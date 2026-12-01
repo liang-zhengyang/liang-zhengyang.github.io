@@ -26,6 +26,7 @@ My research interest includes MLLM, Video LLM and Video Agent. <a href="https://
 
 
 # 🔥 News
+- *2026.12*: &nbsp; The [ResiSight]({{ '/resisight/' | relative_url }}) project page is live with interactive demos on visual token compression.
 - *2026.11*: &nbsp;🎉🎉 New paper [ManimCode](https://liang-zhengyang.github.io/manimcode/): a single 4B model that writes, reviews, and revises educational animations, trained on 24,034 render-verified revision trajectories.
 - *2025.12*: &nbsp;🎉🎉 We have launched the first open-web video search benchmark: [Video-Browsecomp](https://liang-zhengyang.github.io/video-browsecomp/).
 - *2025.11*: &nbsp;🎉🎉 We released UniVA, an open-source universal video agent. Try it on [UniVA](https://univa.online).
@@ -47,6 +48,15 @@ My research interest includes MLLM, Video LLM and Video Agent. <a href="https://
   <span id="publication-count" role="status" aria-live="polite" aria-atomic="true"></span>
 </div>
 <div id="scholar-publications" class="publication-scroll" tabindex="0" role="region" aria-label="Publications, scroll to browse"></div>
+<div class='paper-box' data-scholar-year='2026'><div class='paper-box-image'><div class="paper-image-container"><div class="badge">Project</div><img src="{{ '/resisight/assets/teaser.webp' | relative_url }}" alt="ResiSight compares four ways to supervise a model using retained visual tokens" width="200" height="150" loading="lazy"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation]({{ '/resisight/' | relative_url }})
+
+[**HomePage**]({{ '/resisight/' | relative_url }}) <strong><span class='show_paper_citations' data-title='ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation'></span></strong>
+</div>
+</div>
+
 {% assign manimcode = site.data.manimcode.links %}
 <div class='paper-box' data-scholar-year='2026'><div class='paper-box-image'><div class="paper-image-container"><div class="badge">{% if manimcode.arxiv_id != "" %}Arxiv{% else %}Preprint{% endif %}</div><img src='images/manimcode.jpg' alt="ManimCode" width="200px" height="150px"></div></div>
 <div class='paper-box-text' markdown="1">
