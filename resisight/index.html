@@ -68,6 +68,8 @@ h1{color:#fff;pointer-events:none!important}
 h1 span{display:inline-block;margin-left:-.04em;font-size:clamp(58px,9vw,136px);font-weight:800;font-stretch:125%;line-height:.98;letter-spacing:-.045em;white-space:nowrap;pointer-events:auto;transition:font-stretch .5s cubic-bezier(.2,.8,.2,1)}
 h1 span:hover{font-stretch:62%}
 h1 small{display:block;margin-top:16px;font-size:clamp(20px,2vw,27px);font-weight:500;font-stretch:100%;line-height:1.24;letter-spacing:-.008em;color:#d5dcff;text-wrap:balance}
+.authors{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 16px;margin:12px 0 0;color:#eef1ff}
+.authors small{flex-basis:100%;color:#b9c3f2}
 .say{margin:18px 0 0;max-width:34em;font-size:18px;line-height:1.5;color:#eef1ff}
 .hint{margin:12px 0 0;font-size:15px;color:#b9c3f2}
 .where{margin:auto 0 0;padding-top:22px;color:#b9c3f2}
@@ -381,6 +383,13 @@ h1 span{animation:wide 1.3s cubic-bezier(.2,.8,.2,1)}
 <div class="in top">
 <div class="title">
 <h1><span>ResiSight</span><small>Adapting Decoders to Visual Token Compression via <nobr>On-Policy Self-Distillation</nobr></small></h1>
+<p class="authors">
+  <span>Jiatong Si<sup>*</sup></span>
+  <span>Zhengyang Liang<sup>*</sup></span>
+  <span>Zhihan Zhang</span>
+  <span>Lizi Liao</span>
+  <small>* Equal contribution</small>
+</p>
 <p class="say">A frozen compressor keeps only a few visual tokens. ResiSight teaches the decoder to answer from what it can still see.</p>
 <p class="hint">Move over the photo to bring its tokens back.</p>
 <p class="where">Singapore Management University</p>
@@ -512,6 +521,7 @@ h1 span{animation:wide 1.3s cubic-bezier(.2,.8,.2,1)}
 
 <section class="band night dis last" id="citation"><div class="in"><h2>Citation</h2><div class="bib"><pre id="bib">@misc{resisight2026,
   title  = {ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation},
+  author = {Si, Jiatong and Liang, Zhengyang and Zhang, Zhihan and Liao, Lizi},
   year   = {2026}
 }</pre><button type="button" id="copy">Copy</button></div></div></section>
 

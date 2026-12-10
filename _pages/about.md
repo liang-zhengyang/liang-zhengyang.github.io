@@ -53,6 +53,9 @@ My research interest includes MLLM, Video LLM and Video Agent. <a href="https://
 
 [ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation]({{ '/resisight/' | relative_url }})
 
+Jiatong Si<sup>*</sup>, <strong>Zhengyang Liang<sup>*</sup></strong>, Zhihan Zhang, Lizi Liao<br>
+<small>* Equal contribution</small>
+
 [**HomePage**]({{ '/resisight/' | relative_url }}) <strong><span class='show_paper_citations' data-title='ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation'></span></strong>
 </div>
 </div>
