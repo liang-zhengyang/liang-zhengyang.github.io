@@ -1,0 +1,313 @@
+Generate a report based on the following video list.
+
+VIDEO LIST:
+[
+  {
+    "id": "0tQjJSqqZvs",
+    "title": "How coffee got quicker | Moments of Vision 2 - Jessica Oreck"
+  },
+  {
+    "id": "3T7jMcstxY0",
+    "title": "The Greatest Ever Infographic - Numberphile"
+  },
+  {
+    "id": "3TGbI0xTgms",
+    "title": "Introduction to the Russian Revolution"
+  },
+  {
+    "id": "3WrHSdaC9-A",
+    "title": "2. How much variation in space and in time through the history of Haitian Creole?"
+  },
+  {
+    "id": "3k4VunlW5ww",
+    "title": "Thanksgiving (1621)"
+  },
+  {
+    "id": "5qWI2pEv0wg",
+    "title": "Hitler's Beer Hall Putsch | The 20th century | World history | Khan Academy"
+  },
+  {
+    "id": "7k6n46xBTxs",
+    "title": "How the sandwich was invented | Moments of Vision 5 - Jessica Oreck"
+  },
+  {
+    "id": "8PWca6-fvec",
+    "title": "How the bra was invented | Moments of Vision 1 - Jessica Oreck"
+  },
+  {
+    "id": "98sFkESm0xg",
+    "title": "How the Band-Aid was invented | Moments of Vision 3 - Jessica Oreck"
+  },
+  {
+    "id": "9HmERWNR7fk",
+    "title": "How Brutal Were The British Prison Colonies?"
+  },
+  {
+    "id": "9m4wi5gPdHg",
+    "title": "The Great Missouri Train Robbery (1874)"
+  },
+  {
+    "id": "AGCUm_jWtt4",
+    "title": "How does math guide our ships at sea? - George Christoph"
+  },
+  {
+    "id": "C_akTI3vnHQ",
+    "title": "The Post-War Social Contract"
+  },
+  {
+    "id": "ChiYv9Uk4-E",
+    "title": "Grover Cleveland: White House Wedding (1885 - 1889)"
+  },
+  {
+    "id": "CsOwVZrWRYc",
+    "title": "Historical role models - Amy Bissetta"
+  },
+  {
+    "id": "D9Y8Doh5a9c",
+    "title": "The Lost Colony of Roanoke - settlement and disappearance"
+  },
+  {
+    "id": "DZxG2miqgZI",
+    "title": "England in the Age of Exploration"
+  },
+  {
+    "id": "D_QDWFIsqQo",
+    "title": "Press Gangs (Impressment)"
+  },
+  {
+    "id": "D_bfkIY16y0",
+    "title": "What Thanksgiving Means In A Post-Trump World"
+  },
+  {
+    "id": "EwEpNBcJLZQ",
+    "title": "Warren G. Harding: Posthumous Scandal (1921 - 1923)"
+  },
+  {
+    "id": "EzakQuKqBeQ",
+    "title": "Who is Alexander von Humboldt? - George Mehler"
+  },
+  {
+    "id": "GiuuoYkQJXk",
+    "title": "Uncle Tom's Cabin part 2"
+  },
+  {
+    "id": "IglMYrOnKbo",
+    "title": "Benjamin Harrison: Make Grandpa Proud (1889 - 1893)"
+  },
+  {
+    "id": "KybxcNCNeg8",
+    "title": "Peasant Revolts in Response to Forced Collectivization"
+  },
+  {
+    "id": "LsfS7FVH-iE",
+    "title": "Love Affair That Made the Hundred Years' War Inevitable"
+  },
+  {
+    "id": "N9AsPod7g5o",
+    "title": "Millard Fillmore: Last of the Whigs (1850 - 1853)"
+  },
+  {
+    "id": "OmiGPen5vSo",
+    "title": "The New Deal at Work"
+  },
+  {
+    "id": "QF59xcceqrc",
+    "title": "The rise and fall of Italy’s warriors-for-hire - Stephanie Honchell Smith"
+  },
+  {
+    "id": "QxOepsiQNtE",
+    "title": "Annie Jump Cannon - The Astronomer (Lego Research Institute!)"
+  },
+  {
+    "id": "ReM-G9V5VrY",
+    "title": "Distorting Madonna in Medieval art - James Earle"
+  },
+  {
+    "id": "TPQ5sYkNXL4",
+    "title": "Savage Stanley of the Cruel Congo, Hero or zero?"
+  },
+  {
+    "id": "TmFET3F64pE",
+    "title": "More detail on the Treaty of Versailles and Germany | World history | Khan Academy"
+  },
+  {
+    "id": "Tn6zTsbHr7M",
+    "title": "Where does Halloween come from?"
+  },
+  {
+    "id": "Ts3LIirgDbU",
+    "title": "The dangerous race for the South Pole - Elizabeth Leane"
+  },
+  {
+    "id": "ULN_6DXynCg",
+    "title": "Beginning of the Civil War"
+  },
+  {
+    "id": "V-eqmLplZOE",
+    "title": "Franklin Pierce: The Compromise Candidate (1853 - 1857)"
+  },
+  {
+    "id": "V_7_hLqI_Rk",
+    "title": "What happened to the only Japanese passenger on the Titanic?"
+  },
+  {
+    "id": "WaWuLLuBaVo",
+    "title": "World War I: Homefront | Period 7: 1890-1945 | AP US History | Khan Academy"
+  },
+  {
+    "id": "XC1eb_uFlCU",
+    "title": "AP US history short answer example 1 | US History | Khan Academy"
+  },
+  {
+    "id": "YRJX5jvORzQ",
+    "title": "Bryan Stevenson ’85 | \"We can't recover from this history until we deal with it.\""
+  },
+  {
+    "id": "YgLYZPHXgXo",
+    "title": "The Serial: From Dickens To Star Wars"
+  },
+  {
+    "id": "YxiSd6HW75M",
+    "title": "Developing an American colonial identity | Period 2: 1607-1754 | AP US History | Khan Academy"
+  },
+  {
+    "id": "ZE_M0_k4mG4",
+    "title": "Later stages of the Civil War part 1"
+  },
+  {
+    "id": "_1aJlNqM1HY",
+    "title": "Filippo Brunelleschi: Great Minds"
+  },
+  {
+    "id": "aNkrawaaiZQ",
+    "title": "Pattern of US Cold War interventions | The 20th century | World history | Khan Academy"
+  },
+  {
+    "id": "ay1QGPg2R98",
+    "title": "Italy backs out of Triple Alliance | The 20th century | World history | Khan Academy"
+  },
+  {
+    "id": "bKKjWyOtyTg",
+    "title": "That Time the US Government Poisoned Alcohol"
+  },
+  {
+    "id": "bOVQYIGtqXk",
+    "title": "Jim Crow part 1 | The Gilded Age (1865-1898) | US History | Khan Academy"
+  },
+  {
+    "id": "btrAakeGwyY",
+    "title": "Did Stock Brokers Jump off Buildings during the 1929 Stock Market Crash?"
+  },
+  {
+    "id": "cFpXpDr44cY",
+    "title": "Buccaneers"
+  },
+  {
+    "id": "cFzj6RQNkx0",
+    "title": "Nicholas Barbon"
+  },
+  {
+    "id": "cdwVmbhCvs8",
+    "title": "The Countess that Bathed in the Blood of her Victims!"
+  },
+  {
+    "id": "cyfxQ6sdaIE",
+    "title": "How Braille was invented | Moments of Vision 9 - Jessica Oreck"
+  },
+  {
+    "id": "dBzm6e5oLAw",
+    "title": "The Pony Express (1860-61)"
+  },
+  {
+    "id": "dC7BtsV-ddc",
+    "title": "The Gilded Age part 1 | The Gilded Age (1865-1898) | US History | Khan Academy"
+  },
+  {
+    "id": "eUJya1CJe8c",
+    "title": "Jim Crow part 4 | The Gilded Age (1865-1898) | US History | Khan Academy"
+  },
+  {
+    "id": "g1lC2OIMipA",
+    "title": "Early English settlements - Jamestown"
+  },
+  {
+    "id": "gIEQ32s35ZE",
+    "title": "The early Temperance movement - part 2"
+  },
+  {
+    "id": "ghgPq2wjQUQ",
+    "title": "US History Overview 1: Jamestown to the Civil War"
+  },
+  {
+    "id": "hfNchAlXoMU",
+    "title": "Consequences of Forced Collectivization"
+  },
+  {
+    "id": "i2UleKAxli0",
+    "title": "Did civilians really have a picnic during a battle?"
+  },
+  {
+    "id": "jZnJLEyJtBU",
+    "title": "Jamestown - the impact of tobacco"
+  },
+  {
+    "id": "jv4bWkoG4k8",
+    "title": "The controversial origins of the Encyclopedia - Addison Anderson"
+  },
+  {
+    "id": "o0K8bb9uJQ4",
+    "title": "Jacksonian Democracy part 1"
+  },
+  {
+    "id": "ou-o7e1J4zQ",
+    "title": "Martin Van Buren: Best Mutton Chops Ever (1837 - 1841)"
+  },
+  {
+    "id": "owNMCTmbG9w",
+    "title": "Why Don't Americans Eat Reindeer?"
+  },
+  {
+    "id": "rS3YfhAiXHU",
+    "title": "Viking Raid on Lindisfarne  (AD793)"
+  },
+  {
+    "id": "tjZHpUgjmXo",
+    "title": "How Tennyson Grieves In Poetry"
+  },
+  {
+    "id": "uLNWhyNBvW4",
+    "title": "The Hawaiian story of the wind keepers - Sydney Iaukea"
+  },
+  {
+    "id": "uaef1AR4xP4",
+    "title": "Shaping American national identity from 1890 to 1945 | AP US History | Khan Academy"
+  },
+  {
+    "id": "vPnKHpi8cYE",
+    "title": "AP US history DBQ example 2 | The historian's toolkit | US History | Khan Academy"
+  },
+  {
+    "id": "vbAbCp9elFU",
+    "title": "Takeaways from Benjamin Franklin's life"
+  },
+  {
+    "id": "wMG7U3ODAyU",
+    "title": "US v. Carroll Towing"
+  },
+  {
+    "id": "xUbgRHeCOyY",
+    "title": "The value of historical context | Reading | Khan Academy"
+  },
+  {
+    "id": "yA-NYmO8dDk",
+    "title": "Benjamin Franklin becomes a writer | US History | Khan Academy"
+  },
+  {
+    "id": "yA00JNZYu7k",
+    "title": "How the popsicle was invented | Moments of Vision 11 - Jessica Oreck"
+  },
+  {
+    "id": "zdfYEJa_Q38",
+    "title": "The Complacent Class (Episode 1/5)"
+  }
+]

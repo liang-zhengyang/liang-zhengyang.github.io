@@ -1,0 +1,424 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="../../style.css"><title>A Developer&#x27;s Guide to Git, GitHub, and the Modern Toolchain · EVA report</title><script src="../../report-outline.js" defer></script></head><body class="reading-page"><header class="top"><nav class="wrap"><a class="brand" href="../../index.html"><i class="mark" aria-hidden="true"><i></i><i></i><i></i></i>EVA<span>/</span><small>Research</small></a><a href="../../index.html#cases">All case studies</a><a class="minor" href="../../assets/connecting-the-dots.pdf">Paper PDF</a></nav></header><main class="wrap report-layout"><div class="reader report-body"><div class="readmeta"><a href="index.html">Case study</a> · <a class="input-list" href="videos.html">Original video list (53)</a></div><p class="eyebrow theme">Full generated report · list65</p><article><h1>A Developer's Guide to Git, GitHub, and the Modern Toolchain</h1>
+<p>This report synthesizes the full breadth of available video material into a coherent guide covering version control fundamentals, collaborative workflows, open-source contribution, and the productivity tooling that surrounds them. The 53 source videos span beginner introductions through intermediate Git concepts, practical editor configuration, continuous integration, and open-source career strategy.</p>
+<p>The guide is organized so that prerequisites come first: command-line basics, then Git fundamentals (commits, branching, merging), the GitHub platform and workflow, open-source contribution models, and finally editor and productivity tooling that supports the entire development process.</p>
+<h2 id="sec-1-command-line-fundamentals">1. Command-Line Fundamentals</h2>
+<h3 id="sec-why-the-command-line">Why the Command Line?</h3>
+<p>The command line provides backend access to the operating system, enabling operations the graphical interface cannot perform. Key advantages include:</p>
+<ul>
+<li><strong>Greater control</strong>: Permission and user management, advanced file operations [<a class="video-ref" href="https://www.youtube.com/watch?v=uwAqEzhyjtw&amp;t=144s" target="_blank" rel="noopener noreferrer" title="Command Line Crash Course For Beginners | Terminal Commands · Play at 2:24">uwAqEzhyjtw @ 2:24–3:36</a>].</li>
+<li><strong>Speed and efficiency</strong>: Bulk file operations, aliases, and keyboard-only workflows save hours over time [<a class="video-ref" href="https://www.youtube.com/watch?v=uwAqEzhyjtw&amp;t=175s" target="_blank" rel="noopener noreferrer" title="Command Line Crash Course For Beginners | Terminal Commands · Play at 2:55">uwAqEzhyjtw @ 2:55–3:46</a>].</li>
+<li><strong>Remote server access</strong>: SSH login to headless servers (many Linux servers have no GUI at all) [<a class="video-ref" href="https://www.youtube.com/watch?v=uwAqEzhyjtw&amp;t=226s" target="_blank" rel="noopener noreferrer" title="Command Line Crash Course For Beginners | Terminal Commands · Play at 3:46">uwAqEzhyjtw @ 3:46–4:36</a>].</li>
+<li><strong>Command-line tools</strong>: Git, npm, Sass, webpack, and many frameworks are CLI-first [<a class="video-ref" href="https://www.youtube.com/watch?v=uwAqEzhyjtw&amp;t=276s" target="_blank" rel="noopener noreferrer" title="Command Line Crash Course For Beginners | Terminal Commands · Play at 4:36">uwAqEzhyjtw @ 4:36–5:48</a>].</li>
+<li><strong>Employability</strong>: Most development roles require basic terminal proficiency [<a class="video-ref" href="https://www.youtube.com/watch?v=uwAqEzhyjtw&amp;t=328s" target="_blank" rel="noopener noreferrer" title="Command Line Crash Course For Beginners | Terminal Commands · Play at 5:28">uwAqEzhyjtw @ 5:28–6:09</a>].</li>
+</ul>
+<h3 id="sec-terminology">Terminology</h3>
+<p>The terms are often used interchangeably but have distinct meanings:</p>
+<ul>
+<li><strong>Terminal</strong>: Historically a physical screen+keyboard device; now a terminal emulator program (iTerm2 on Mac, Git Bash or Hyper on Windows, standard terminal on Linux) [<a class="video-ref" href="https://www.youtube.com/watch?v=uwAqEzhyjtw&amp;t=369s" target="_blank" rel="noopener noreferrer" title="Command Line Crash Course For Beginners | Terminal Commands · Play at 6:09">uwAqEzhyjtw @ 6:09–7:10</a>].</li>
+<li><strong>Command line / command prompt</strong>: The interface within the terminal where you type commands [<a class="video-ref" href="https://www.youtube.com/watch?v=uwAqEzhyjtw&amp;t=440s" target="_blank" rel="noopener noreferrer" title="Command Line Crash Course For Beginners | Terminal Commands · Play at 7:20">uwAqEzhyjtw @ 7:20–7:41</a>].</li>
+<li><strong>Shell</strong>: The program that reads input and displays output — &quot;the OS of the terminal.&quot; Bash is most common on Linux/Unix; Macs now default to ZSH. Windows historically used command.com, then CMD.exe, then PowerShell — all different from Unix shells [<a class="video-ref" href="https://www.youtube.com/watch?v=uwAqEzhyjtw&amp;t=471s" target="_blank" rel="noopener noreferrer" title="Command Line Crash Course For Beginners | Terminal Commands · Play at 7:51">uwAqEzhyjtw @ 7:51–9:54</a>].</li>
+</ul>
+<p>For Windows users following Unix-style tutorials, Git Bash is recommended [<a class="video-ref" href="https://www.youtube.com/watch?v=uwAqEzhyjtw&amp;t=614s" target="_blank" rel="noopener noreferrer" title="Command Line Crash Course For Beginners | Terminal Commands · Play at 10:14">uwAqEzhyjtw @ 10:14–10:35</a>].</p>
+<h3 id="sec-essential-keyboard-shortcuts">Essential Keyboard Shortcuts</h3>
+<table>
+<thead>
+<tr>
+<th>Shortcut</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Up/Down arrows</td>
+<td>Scroll command history</td>
+</tr>
+<tr>
+<td>Tab</td>
+<td>Autocomplete (lists matches on ambiguity)</td>
+</tr>
+<tr>
+<td>Ctrl+L</td>
+<td>Clear screen</td>
+</tr>
+<tr>
+<td>Ctrl+C</td>
+<td>Cancel current command</td>
+</tr>
+<tr>
+<td>Ctrl+R</td>
+<td>Search command history</td>
+</tr>
+<tr>
+<td>Ctrl+D</td>
+<td>Close terminal</td>
+</tr>
+</tbody>
+</table>
+<h3 id="sec-core-navigation-and-file-commands">Core Navigation and File Commands</h3>
+<p>Basic commands: <code>man</code> (manual; on Windows use <code>command --help</code>), <code>whoami</code>, <code>date</code>, <code>clear</code> [<a class="video-ref" href="https://www.youtube.com/watch?v=uwAqEzhyjtw&amp;t=697s" target="_blank" rel="noopener noreferrer" title="Command Line Crash Course For Beginners | Terminal Commands · Play at 11:37">uwAqEzhyjtw @ 11:37–12:00</a>].</p>
+<p><strong>Navigation</strong>:</p>
+<ul>
+<li><code>pwd</code> — print working directory</li>
+<li><code>ls</code> — list files (<code>-a</code> for hidden, <code>-l</code> for long listing with permissions/owner/size/date, combinable as <code>-al</code>, <code>-r</code> for reverse)</li>
+<li><code>cd</code> — change directory (bare for target, <code>~</code> for home, <code>..</code> for parent, <code>/</code> for root, <code>-</code> for previous folder)</li>
+<li><code>open</code> (Mac) / <code>start</code> (Windows) / <code>xdg-open</code> (Linux) — open files or URLs in the GUI [<a class="video-ref" href="https://www.youtube.com/watch?v=uwAqEzhyjtw&amp;t=720s" target="_blank" rel="noopener noreferrer" title="Command Line Crash Course For Beginners | Terminal Commands · Play at 12:00">uwAqEzhyjtw @ 12:00–14:00</a>]</li>
+</ul>
+<p><strong>File operations</strong>:</p>
+<ul>
+<li><code>mkdir</code> — create directory</li>
+<li><code>touch</code> — create file (supports multiple files at once)</li>
+<li><code>cat</code> — view/create/concatenate files; write via redirection (<code>&gt;</code> overwrites, <code>&gt;&gt;</code> appends, Ctrl+D to end input, <code>-n</code> for line numbers)</li>
+<li><code>less</code> — scroll through a file (q to quit)</li>
+<li><code>head</code>/<code>tail</code> — show first/last 10 lines (<code>-n N</code> to change count)</li>
+<li><code>echo</code> — print text or write to a file</li>
+<li><code>grep</code> — search patterns in files (supports regular expressions)</li>
+<li><code>find</code> — locate files by conditions (<code>-name</code> with wildcards, <code>-empty</code>, <code>-delete); output piped with </code>&gt;` into a file</li>
+<li><code>rm</code> — remove files; needs <code>-r</code> for directories and <code>-rf</code> to force non-empty ones (use with caution)</li>
+<li><code>cp</code> — copy; <code>mv</code> — move and rename</li>
+<li><code>tar</code> — create tarballs (<code>tar -czvf name.tar.gz folder</code>), inspect (<code>-tzvf</code>), extract (<code>-xzvf</code>)</li>
+<li><code>ln -s</code> — create symbolic links (shortcuts, not copies) [<a class="video-ref" href="https://www.youtube.com/watch?v=uwAqEzhyjtw&amp;t=840s" target="_blank" rel="noopener noreferrer" title="Command Line Crash Course For Beginners | Terminal Commands · Play at 14:00">uwAqEzhyjtw @ 14:00–16:30</a>]</li>
+</ul>
+<p><strong>Text editors in the terminal</strong>:</p>
+<ul>
+<li><code>nano</code> — simple terminal editor (Ctrl+X, Y, Enter to save) — essential on headless servers [<a class="video-ref" href="https://www.youtube.com/watch?v=uwAqEzhyjtw&amp;t=990s" target="_blank" rel="noopener noreferrer" title="Command Line Crash Course For Beginners | Terminal Commands · Play at 16:30">uwAqEzhyjtw @ 16:30–17:00</a>]</li>
+<li><code>vim</code> — powerful but steep learning curve (i to insert, Esc, :wq to save and exit)</li>
+</ul>
+<h2 id="sec-2-git-and-github-fundamentals">2. Git and GitHub Fundamentals</h2>
+<h3 id="sec-what-git-is">What Git Is</h3>
+<p>Git is a distributed version control tool that saves changes to groups of files so you can revert back if needed. Unlike local version control (one computer) or centralized version control (shared server), distributed version control gives every client a complete backup of all files and history. If the server is lost, clients simply wait to regain contact and then upload changes. Files transition between three states: <strong>modified</strong>, <strong>staged</strong>, and <strong>committed</strong>. Git stores file changes as a compressed database plus a working directory and staging area [<a class="video-ref" href="https://www.youtube.com/watch?v=r63f51ce84A&amp;t=113s" target="_blank" rel="noopener noreferrer" title="Git Video Tutorial · Play at 1:53">r63f51ce84A @ 1:53–2:23</a>].</p>
+<p>GitHub is a hosted repository service built on top of Git. It provides a web platform, issue tracking, project boards, and continuous integration via GitHub Actions. GitHub makes it easy because you don&#x27;t need to set up your own server [<a class="video-ref" href="https://www.youtube.com/watch?v=DR7MLaAKcUk&amp;t=42s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: Introduction (1/11) · Play at 0:42">DR7MLaAKcUk @ 0:42–1:12</a>].</p>
+<h3 id="sec-installation-and-configuration">Installation and Configuration</h3>
+<p><strong>Installing Git</strong> (download from git-scm.com):</p>
+<ul>
+<li>Windows: installer includes Git Bash and Git GUI options [<a class="video-ref" href="https://www.youtube.com/watch?v=r63f51ce84A&amp;t=174s" target="_blank" rel="noopener noreferrer" title="Git Video Tutorial · Play at 2:54">r63f51ce84A @ 2:54–4:05</a>].</li>
+<li>Mac: use the installer [<a class="video-ref" href="https://www.youtube.com/watch?v=r63f51ce84A&amp;t=287s" target="_blank" rel="noopener noreferrer" title="Git Video Tutorial · Play at 4:47">r63f51ce84A @ 4:47–5:27</a>].</li>
+<li>Linux: <code>sudo apt-get install git</code> or equivalent package manager [<a class="video-ref" href="https://www.youtube.com/watch?v=TI3yVcSahzk&amp;t=1s" target="_blank" rel="noopener noreferrer" title="Setting up Git and GitHub · Play at 0:01">TI3yVcSahzk @ 0:01–1:14</a>], [<a class="video-ref" href="https://www.youtube.com/watch?v=r63f51ce84A&amp;t=164s" target="_blank" rel="noopener noreferrer" title="Git Video Tutorial · Play at 2:44">r63f51ce84A @ 2:44–2:54</a>].</li>
+</ul>
+<p><strong>Configuring Git</strong> (run after installation, once per machine):</p>
+<pre><code>git config --global user.name &quot;Your Name&quot;
+git config --global user.email &quot;your@email.com&quot;
+</code></pre>
+<p>The email must exactly match the one used to sign up for GitHub [<a class="video-ref" href="https://www.youtube.com/watch?v=yXT1ElMEkW8&amp;t=650s" target="_blank" rel="noopener noreferrer" title="1.6: Cloning Repo and Push/Pull - Git and GitHub for Poets · Play at 10:50">yXT1ElMEkW8 @ 10:50–11:44</a>]. Set your preferred editor with <code>git config --global core.editor vim</code> (or <code>textwrangler</code>, etc.) [<a class="video-ref" href="https://www.youtube.com/watch?v=r63f51ce84A&amp;t=338s" target="_blank" rel="noopener noreferrer" title="Git Video Tutorial · Play at 5:38">r63f51ce84A @ 5:38–7:09</a>]. View all settings with <code>git config --list</code> [<a class="video-ref" href="https://www.youtube.com/watch?v=r63f51ce84A&amp;t=439s" target="_blank" rel="noopener noreferrer" title="Git Video Tutorial · Play at 7:19">r63f51ce84A @ 7:19–7:49</a>].</p>
+<h3 id="sec-how-commits-work">How Commits Work</h3>
+<p>A commit is a snapshot identified by a 40-character SHA-1 hash. Inside that hash are blobs (lightweight file representations) plus metadata: author, timestamp, and the parent commit. Because commit IDs are permanent history, Git uses a <strong>two-step commit</strong> process:</p>
+<ol>
+<li><strong><code>git add</code></strong> — moves chosen files into the staging area</li>
+<li><strong><code>git commit</code></strong> — stores the snapshot</li>
+</ol>
+<p>This staging area lets you separate unrelated changes (e.g., index.html vs. CSS) into different commits [<a class="video-ref" href="https://www.youtube.com/watch?v=JXM7MO2GgGg&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: How Commits Work · Play at 0:00">JXM7MO2GgGg @ 0:00–0:52</a>], [<a class="video-ref" href="https://www.youtube.com/watch?v=TfbgO07ZEYE&amp;t=1s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: 2-Step Commit · Play at 0:01">TfbgO07ZEYE @ 0:01–1:28</a>].</p>
+<p><img src="frames/Uszj_k0DGsg_at_140.7.jpg" alt="The perfect commit groups related changes: files A and B into commit C1, and file C into commit C2" width="768" height="480" loading="lazy" /><span class="frame-credit"><a class="frame-ref" href="https://www.youtube.com/watch?v=Uszj_k0DGsg&amp;t=140s" target="_blank" rel="noopener noreferrer" title="Git for Professionals Tutorial - Tools &amp; Concepts for Mastering Version Control with Git">Watch on YouTube at 2:20.7</a></span></p>
+<h3 id="sec-crafting-the-perfect-commit">Crafting the Perfect Commit</h3>
+<p>The golden rule: <strong>one topic per commit</strong>. A commit that mixes too many topics is hard to understand. Use the staging area to select specific files or even partial file content via <code>git add -p</code>, which steps through each chunk (hunk) and asks y/n per hunk. This allows a single file to appear both staged and unstaged simultaneously [<a class="video-ref" href="https://www.youtube.com/watch?v=Uszj_k0DGsg&amp;t=94s" target="_blank" rel="noopener noreferrer" title="Git for Professionals Tutorial - Tools &amp; Concepts for Mastering Version Control with Git · Play at 1:34">Uszj_k0DGsg @ 1:34–5:43</a>].</p>
+<p><img src="frames/Uszj_k0DGsg_at_296.3.jpg" alt="git add -p interactive patch staging: Git steps through each hunk of index.html, asking whether to include it" width="768" height="480" loading="lazy" /><span class="frame-credit"><a class="frame-ref" href="https://www.youtube.com/watch?v=Uszj_k0DGsg&amp;t=296s" target="_blank" rel="noopener noreferrer" title="Git for Professionals Tutorial - Tools &amp; Concepts for Mastering Version Control with Git">Watch on YouTube at 4:56.3</a></span></p>
+<p><strong>Commit messages</strong> should follow this format:</p>
+<ul>
+<li>A heading of 50 characters or less (difficulty writing one signals too many topics mixed in)</li>
+<li>A blank line</li>
+<li>A paragraph describing the original problem, the specific change, the result, and possible future improvements</li>
+</ul>
+<p>A concise subject line is a strong signal: if you struggle to write a short summary, you&#x27;ve likely mixed too many topics [<a class="video-ref" href="https://www.youtube.com/watch?v=Uszj_k0DGsg&amp;t=354s" target="_blank" rel="noopener noreferrer" title="Git for Professionals Tutorial - Tools &amp; Concepts for Mastering Version Control with Git · Play at 5:54">Uszj_k0DGsg @ 5:54–8:10</a>],.</p>
+<h3 id="sec-core-git-commands">Core Git Commands</h3>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>git clone &lt;url&gt;</code></td>
+<td>Copy a remote repository locally</td>
+</tr>
+<tr>
+<td><code>git pull</code></td>
+<td>Bring down colleagues' pushed changes</td>
+</tr>
+<tr>
+<td><code>git branch [name]</code></td>
+<td>Create a branch</td>
+</tr>
+<tr>
+<td><code>git checkout</code> / <code>git switch</code></td>
+<td>Switch to a branch</td>
+</tr>
+<tr>
+<td><code>git status</code></td>
+<td>Inspect state at any time</td>
+</tr>
+<tr>
+<td><code>git add</code> then <code>git commit</code></td>
+<td>Two-step commit</td>
+</tr>
+<tr>
+<td><code>git push origin master</code></td>
+<td>Upload local commits to the remote</td>
+</tr>
+</tbody>
+</table>
+<p><code>git status</code> is the most useful command — run it at any time to see what&#x27;s modified, staged, or untracked [<a class="video-ref" href="https://www.youtube.com/watch?v=bbanTh2CoAY&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: Most Used Git Commands · Play at 0:00">bbanTh2CoAY @ 0:00–1:59</a>], [<a class="video-ref" href="https://www.youtube.com/watch?v=yXT1ElMEkW8&amp;t=476s" target="_blank" rel="noopener noreferrer" title="1.6: Cloning Repo and Push/Pull - Git and GitHub for Poets · Play at 7:56">yXT1ElMEkW8 @ 7:56–8:50</a>].</p>
+<h3 id="sec-inspecting-history">Inspecting History</h3>
+<ul>
+<li><code>git diff</code> — shows unstaged changes</li>
+<li><code>git diff --cached</code> — shows staged-but-uncommitted changes</li>
+<li><code>git log</code> — lists commits reverse-chronologically (q to exit)</li>
+<li><code>git log --pretty=oneline</code> — one line per commit</li>
+<li><code>git log --pretty=format:'%h:%an:%ar:%s'</code> — abbreviated hash, author, date, subject</li>
+<li><code>git log -p -2</code> — patches of last two commits</li>
+<li><code>git log --stat</code> — abbreviated stats</li>
+<li><code>git log --since='1.weeks'</code> / <code>--since=2014-04-12</code> / <code>--before=date</code> — date filtering</li>
+<li><code>git commit --amend</code> — rewrites the previous commit (message or content)</li>
+<li><code>git rm -f</code> — removes a staged file (force needed)</li>
+<li><code>git rm --cached</code> — removes from staging but keeps on disk</li>
+<li><code>git mv</code> — renames files</li>
+<li><code>git reset HEAD &lt;file&gt;</code> — unstages a file</li>
+</ul>
+<h3 id="sec-gitignore">.gitignore</h3>
+<p>To exclude build artifacts and other files from tracking, create a <code>.gitignore</code> file. Templates are available at <code>github.com/github/gitignore</code>.</p>
+<h2 id="sec-3-branching-merging-and-history-rewriting">3. Branching, Merging, and History Rewriting</h2>
+<h3 id="sec-branch-mechanics">Branch Mechanics</h3>
+<p>A branch is a copy of the codebase within the same repository, allowing multiple people to work independently. The <strong>HEAD</strong> is the currently active (checked-out) branch — only one at a time — and where new commits land. Most work happens in local branches; remote branches (on GitHub/GitLab/Bitbucket) mainly exist for synchronization [<a class="video-ref" href="https://www.youtube.com/watch?v=e2IbNHi4uCI&amp;t=112s" target="_blank" rel="noopener noreferrer" title="Git Branches Tutorial · Play at 1:52">e2IbNHi4uCI @ 1:52–3:04</a>].</p>
+<p><strong>Creating branches</strong>: <code>git branch [name]</code> creates a branch at the current revision, or supply a specific revision hash to start from a different point. Branches can only be created locally; remotes get them by publishing [<a class="video-ref" href="https://www.youtube.com/watch?v=e2IbNHi4uCI&amp;t=184s" target="_blank" rel="noopener noreferrer" title="Git Branches Tutorial · Play at 3:04">e2IbNHi4uCI @ 3:04–5:19</a>].</p>
+<p><strong>Switching branches</strong>: <code>git checkout [name]</code> or preferably <code>git switch [name]</code> (single-purpose, less ambiguous) [<a class="video-ref" href="https://www.youtube.com/watch?v=e2IbNHi4uCI&amp;t=330s" target="_blank" rel="noopener noreferrer" title="Git Branches Tutorial · Play at 5:30">e2IbNHi4uCI @ 5:30–7:26</a>].</p>
+<p><strong>Renaming</strong>: <code>git branch -m [newname]</code> for the HEAD branch; for non-HEAD branches, provide the old name too: <code>git branch -m [oldname] [newname]</code> [<a class="video-ref" href="https://www.youtube.com/watch?v=e2IbNHi4uCI&amp;t=456s" target="_blank" rel="noopener noreferrer" title="Git Branches Tutorial · Play at 7:36">e2IbNHi4uCI @ 7:36–9:30</a>].</p>
+<p><strong>Publishing</strong>: <code>git push -u origin [branch]</code> uploads a local branch to the remote. The <code>-u</code> flag establishes a <strong>tracking connection</strong> so later <code>git push</code>/<code>git pull</code> need no arguments [<a class="video-ref" href="https://www.youtube.com/watch?v=e2IbNHi4uCI&amp;t=631s" target="_blank" rel="noopener noreferrer" title="Git Branches Tutorial · Play at 10:31">e2IbNHi4uCI @ 10:31–12:15</a>].</p>
+<p><img src="frames/e2IbNHi4uCI_at_736.9.jpg" alt="A local branch &quot;develop&quot; tracks the remote branch &quot;origin/develop&quot;, showing 1 commit ahead (C5) and 2 commits behind (C2 + C4)" width="768" height="480" loading="lazy" /><span class="frame-credit"><a class="frame-ref" href="https://www.youtube.com/watch?v=e2IbNHi4uCI&amp;t=736s" target="_blank" rel="noopener noreferrer" title="Git Branches Tutorial">Watch on YouTube at 12:16.9</a></span></p>
+<p><strong>Tracking</strong>: Once a tracking connection is established, <code>git push</code> and <code>git pull</code> work without specifying remote or branch names. The tracking connection knows which branch on which remote to use [<a class="video-ref" href="https://www.youtube.com/watch?v=e2IbNHi4uCI&amp;t=735s" target="_blank" rel="noopener noreferrer" title="Git Branches Tutorial · Play at 12:15">e2IbNHi4uCI @ 12:15–14:00</a>].</p>
+<p><strong>Deleting</strong>: Local branches with <code>git branch -d [name]</code> (cannot delete HEAD; <code>-f</code> forces deletion of commits present nowhere else — destructive). Remote branches with <code>git push --delete origin [name]</code>. When deleting one side, consider deleting its tracking counterpart to avoid clutter [<a class="video-ref" href="https://www.youtube.com/watch?v=e2IbNHi4uCI&amp;t=840s" target="_blank" rel="noopener noreferrer" title="Git Branches Tutorial · Play at 14:00">e2IbNHi4uCI @ 14:00–15:00</a>].</p>
+<p><strong>Comparing branches</strong>: <code>git log main..feature</code> shows commits on feature not on main [<a class="video-ref" href="https://www.youtube.com/watch?v=e2IbNHi4uCI&amp;t=900s" target="_blank" rel="noopener noreferrer" title="Git Branches Tutorial · Play at 15:00">e2IbNHi4uCI @ 15:00–16:00</a>].</p>
+<h3 id="sec-integrating-branches-merge-vs-rebase">Integrating Branches: Merge vs. Rebase</h3>
+<p><strong>Merge</strong> is the most common integration method. Checkout the receiving branch, then <code>git merge [branch]</code>. Most merges produce an automatic merge commit — &quot;a knot&quot; connecting two branches. If one branch has no new commits since the common ancestor, Git performs a fast-forward merge,, [<a class="video-ref" href="https://www.youtube.com/watch?v=tYOl25gyuvk&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: Merging · Play at 0:00">tYOl25gyuvk @ 0:00–0:42</a>].</p>
+<p><strong>Rebase</strong> is an alternative, not inherently better or worse — team conventions decide. Rebase removes branch A's commits after the common ancestor (temporarily parked), applies branch B's commits, then replays A's commits on top, producing a straight-line history with no merge commit:</p>
+<p><img src="frames/PBtApBmgc1M_at_6.0.jpg" alt="Whiteboard diagram: git merge interleaves commits (A B E C F D), while git rebase produces a linear history (A B C D E F)" width="854" height="480" loading="lazy" /><span class="frame-credit"><a class="frame-ref" href="https://www.youtube.com/watch?v=PBtApBmgc1M&amp;t=6s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: Rebasing">Watch on YouTube at 0:06.0</a></span></p>
+<p><strong>Critical caveat</strong>: Rebase rewrites history — replayed commits get new parents and therefore new hashes. Safe for unpublished local commits (e.g., cleaning up a feature branch before integrating), but the rule is: <strong>do not rewrite commits already pushed to a shared remote</strong>. Always check with collaborators which approach the team expects, [<a class="video-ref" href="https://www.youtube.com/watch?v=PBtApBmgc1M&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: Rebasing · Play at 0:00">PBtApBmgc1M @ 0:00–1:12</a>].</p>
+<h3 id="sec-merge-conflicts">Merge Conflicts</h3>
+<p>Merge conflicts can occur on any integration action — merge, rebase, interactive rebase, cherry-pick, pull, or stash pop — whenever changes contradict each other. Classic example: the same line changed on two branches (e.g., line 4 of index.html edited on both). Multiple files or multiple portions of one file can conflict at once. Git usually merges effortlessly and only asks for a human decision when it cannot choose, [<a class="video-ref" href="https://www.youtube.com/watch?v=sfT0WrChMrM&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: Merge Conflicts · Play at 0:00">sfT0WrChMrM @ 0:00–1:28</a>].</p>
+<p><strong>Resolving conflicts</strong>:</p>
+<ol>
+<li>Run <code>git status</code> to see which files have conflicts</li>
+<li>Open the file and look for conflict markers: content after the first marker is from the current branch, a <code>======</code> separator, then the other branch's version</li>
+<li>Pick the version to keep (own, theirs, a mix, or something new — Git doesn't care)</li>
+<li>Remove the markers, save, and commit the resolved files</li>
+<li>Alternatively, <code>git merge --abort</code> or <code>git rebase --abort</code> returns to a clean pre-integration state [<a class="video-ref" href="https://www.youtube.com/watch?v=sfT0WrChMrM&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: Merge Conflicts · Play at 0:00">sfT0WrChMrM @ 0:00–1:28</a>],.</li>
+</ol>
+<h3 id="sec-undoing-commits-safely">Undoing Commits Safely</h3>
+<ul>
+<li><strong><code>git revert</code></strong> — safest method: creates a new commit with the exact opposite changes, so the original commit ID remains unchanged. Safe even on commits already pushed to the remote [<a class="video-ref" href="https://www.youtube.com/watch?v=XiFYShmnI4k&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: Undoing Commits · Play at 0:00">XiFYShmnI4k @ 0:00–1:30</a>].</li>
+<li><strong><code>git reset</code></strong> — popular and often best for local use, but requires care on public/remote commits because it changes commit IDs [<a class="video-ref" href="https://www.youtube.com/watch?v=XiFYShmnI4k&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: Undoing Commits · Play at 0:00">XiFYShmnI4k @ 0:00–1:30</a>].</li>
+<li><strong><code>git commit --amend</code></strong> — mainly for changing a commit message rather than undoing history [<a class="video-ref" href="https://www.youtube.com/watch?v=XiFYShmnI4k&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: Undoing Commits · Play at 0:00">XiFYShmnI4k @ 0:00–1:30</a>].</li>
+<li><strong><code>git cherry-pick</code></strong> — doesn&#x27;t undo but changes the commit ID [<a class="video-ref" href="https://www.youtube.com/watch?v=XiFYShmnI4k&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: Undoing Commits · Play at 0:00">XiFYShmnI4k @ 0:00–1:30</a>].</li>
+</ul>
+<p><strong>Rule of thumb</strong>: prefer <code>revert</code> for undoing; always be aware when an operation changes a commit ID that exists on the remote [<a class="video-ref" href="https://www.youtube.com/watch?v=XiFYShmnI4k&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: Undoing Commits · Play at 0:00">XiFYShmnI4k @ 0:00–1:30</a>].</p>
+<h2 id="sec-4-github-repositories-workflow-and-platform-features">4. GitHub: Repositories, Workflow, and Platform Features</h2>
+<h3 id="sec-creating-and-navigating-a-github-repository">Creating and Navigating a GitHub Repository</h3>
+<p>Create a repository via the plus sign → New Repository. Choose a name and optional description, set it to Public (or Private, which required payment at recording time; Bitbucket was suggested as a free private alternative), and optionally &quot;Initialize with a README.&quot; The repository then exists on GitHub until cloned [<a class="video-ref" href="https://www.youtube.com/watch?v=LR5BYZjuXMU&amp;t=1s" target="_blank" rel="noopener noreferrer" title="Creating a New GitHub Repository · Play at 0:01">LR5BYZjuXMU @ 0:01–1:04</a>], [<a class="video-ref" href="https://www.youtube.com/watch?v=DR7MLaAKcUk&amp;t=114s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: Introduction (1/11) · Play at 1:54">DR7MLaAKcUk @ 1:54–2:24</a>].</p>
+<p><strong>Repository navigation</strong>:</p>
+<ul>
+<li>Files use a folder structure; code files render with color syntax highlighting; &quot;raw&quot; shows plain text; &quot;history&quot; shows per-file changes [<a class="video-ref" href="https://www.youtube.com/watch?v=cII5ItmiYDY&amp;t=1s" target="_blank" rel="noopener noreferrer" title="Navigating a GitHub Repository - Part 1 · Play at 0:01">cII5ItmiYDY @ 0:01–2:19</a>].</li>
+<li><code>README.md</code> in the root is auto-rendered on the repo main page (Markdown: <code>#</code> for headers, <code>*</code> for bullets; compare raw vs. rendered).</li>
+<li>The <strong>Commits</strong> tab shows history — each commit is one or more file changes with a comment. The text under files/folders on the main page is the most recent commit&#x27;s comment, not a description [<a class="video-ref" href="https://www.youtube.com/watch?v=QmrDht7t2gQ&amp;t=1s" target="_blank" rel="noopener noreferrer" title="Navigating a GitHub Repository - Part 2 · Play at 0:01">QmrDht7t2gQ @ 0:01–2:27</a>].</li>
+<li><strong>Issues</strong> track bugs (anyone can submit); <strong>Pull Requests</strong> request that the owner pull a contributor's changes; <strong>branches</strong> (default &quot;master&quot; for simple repos); <strong>contributors</strong> list; <strong>starring</strong> ≈ favoriting; <strong>watching</strong> ≈ notifications.</li>
+</ul>
+<h3 id="sec-cloning-and-working-locally">Cloning and Working Locally</h3>
+<p>Cloning makes a copy of a remote repository on your own machine. Git&#x27;s distributed nature means you get the entire project and can work with no network connection, while still being able to sync manually with the remote on GitHub [<a class="video-ref" href="https://www.youtube.com/watch?v=09wR8kYT3t8&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: Cloning &amp; Working Locally · Play at 0:00">09wR8kYT3t8 @ 0:00–1:48</a>],.</p>
+<p><strong>Steps to clone</strong>:</p>
+<ol>
+<li>Copy the repo's clone URL (HTTPS recommended; SSH avoids repeated password prompts but is more involved; the URL ends in <code>.git</code> meaning the repository itself, not the web UI) [<a class="video-ref" href="https://www.youtube.com/watch?v=yXT1ElMEkW8&amp;t=291s" target="_blank" rel="noopener noreferrer" title="1.6: Cloning Repo and Push/Pull - Git and GitHub for Poets · Play at 4:51">yXT1ElMEkW8 @ 4:51–6:00</a>].</li>
+<li><code>git clone &lt;url&gt;</code> in terminal [<a class="video-ref" href="https://www.youtube.com/watch?v=yXT1ElMEkW8&amp;t=342s" target="_blank" rel="noopener noreferrer" title="1.6: Cloning Repo and Push/Pull - Git and GitHub for Poets · Play at 5:42">yXT1ElMEkW8 @ 5:42–7:00</a>].</li>
+<li><code>cd</code> into the cloned folder first — Git commands only work inside a repository directory [<a class="video-ref" href="https://www.youtube.com/watch?v=yXT1ElMEkW8&amp;t=476s" target="_blank" rel="noopener noreferrer" title="1.6: Cloning Repo and Push/Pull - Git and GitHub for Poets · Play at 7:56">yXT1ElMEkW8 @ 7:56–8:06</a>].</li>
+</ol>
+<p><strong>Working locally</strong>:</p>
+<ul>
+<li>Editing a file locally leaves it &quot;modified&quot; (unlike editing on GitHub, which commits immediately) [<a class="video-ref" href="https://www.youtube.com/watch?v=yXT1ElMEkW8&amp;t=465s" target="_blank" rel="noopener noreferrer" title="1.6: Cloning Repo and Push/Pull - Git and GitHub for Poets · Play at 7:45">yXT1ElMEkW8 @ 7:45–8:50</a>].</li>
+<li>Commit with <code>git commit -a -m 'message'</code> (<code>-a</code> commits all changes; <code>git add</code> is the finer-grained alternative). Note: <code>git commit -a -m</code> skips staging and sacrifices granular tracking, [<a class="video-ref" href="https://www.youtube.com/watch?v=yXT1ElMEkW8&amp;t=538s" target="_blank" rel="noopener noreferrer" title="1.6: Cloning Repo and Push/Pull - Git and GitHub for Poets · Play at 8:58">yXT1ElMEkW8 @ 8:58–10:00</a>].</li>
+<li>First commit requires configuring identity (if not done during setup): <code>git config user.name</code> and <code>git config user.email</code> — the email must exactly match your GitHub signup email [<a class="video-ref" href="https://www.youtube.com/watch?v=yXT1ElMEkW8&amp;t=600s" target="_blank" rel="noopener noreferrer" title="1.6: Cloning Repo and Push/Pull - Git and GitHub for Poets · Play at 10:00">yXT1ElMEkW8 @ 10:00–11:44</a>].</li>
+<li>Pushing: a remote is a duplicate instance of the repo on another server (multiple possible); <code>git remote -v</code> lists them; a clone's default remote is named <code>origin</code>. Full push needs remote and branch: <code>git push origin master</code> [<a class="video-ref" href="https://www.youtube.com/watch?v=yXT1ElMEkW8&amp;t=704s" target="_blank" rel="noopener noreferrer" title="1.6: Cloning Repo and Push/Pull - Git and GitHub for Poets · Play at 11:44">yXT1ElMEkW8 @ 11:44–13:00</a>].</li>
+</ul>
+<h3 id="sec-the-github-workflow-5-steps">The GitHub Workflow (5 Steps)</h3>
+<p>For projects where you have write access:</p>
+<ol>
+<li><strong>Create a branch</strong> — a safe sandbox replica of master; never change master directly</li>
+<li><strong>Make commits</strong> — snapshots of changes</li>
+<li><strong>Open a pull request</strong> on GitHub comparing your branch with master, showing differences</li>
+<li><strong>Collaborate</strong> — reviewers give feedback, more commits can follow</li>
+<li><strong>Merge</strong> the branch back into master</li>
+</ol>
+<p>This workflow ensures production code on master is never changed directly [<a class="video-ref" href="https://www.youtube.com/watch?v=2GO1a1vgNrc&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: Branching and the GitHub Workflow · Play at 0:00">2GO1a1vgNrc @ 0:00–2:12</a>].</p>
+<h3 id="sec-the-open-source-workflow-fork-and-pull">The Open-Source Workflow (Fork and Pull)</h3>
+<p>For repositories where you don't have write access (e.g., contributing to freeCodeCamp):</p>
+<ol>
+<li><strong>Fork</strong> — creates a copy of the repository under your own account where you have write access</li>
+<li><strong>Clone</strong> your fork locally</li>
+<li><strong>Create a branch</strong> (pull requests are always based on branches, not individual commits)</li>
+<li><strong>Make changes</strong>, <code>git add</code> + <code>git commit -m</code></li>
+<li><strong>Push</strong> the branch to your fork with <code>git push --set-upstream origin [branch]</code></li>
+<li><strong>Open a pull request</strong> from your fork to the original repository</li>
+</ol>
+<p>The key difference from the branching workflow: ownership. Branching keeps everything in one repository; forking uses two repositories under different owners [<a class="video-ref" href="https://www.youtube.com/watch?v=4VY0kHqIqyU&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Git &amp; GitHub: GitHub Workflow for Open Source · Play at 0:00">4VY0kHqIqyU @ 0:00–1:38</a>],.</p>
+<h3 id="sec-github-ui-tabs">GitHub UI Tabs</h3>
+<ul>
+<li><strong>Code</strong>: Browse files, branches, history/diffs [<a class="video-ref" href="https://www.youtube.com/watch?v=3HqN-YS8eso&amp;t=324s" target="_blank" rel="noopener noreferrer" title="Getting Started With Open Source &amp; GitHub · Play at 5:24">3HqN-YS8eso @ 5:24–13:13</a>]</li>
+<li><strong>Issues</strong>: Tickets with labels, milestones, templates; non-maintainers can&#x27;t set labels/assignees [<a class="video-ref" href="https://www.youtube.com/watch?v=3HqN-YS8eso&amp;t=518s" target="_blank" rel="noopener noreferrer" title="Getting Started With Open Source &amp; GitHub · Play at 8:38">3HqN-YS8eso @ 8:38–9:39</a>]</li>
+<li><strong>Pull Requests</strong>: Issues plus Files Changed red/green diffs, split vs. unified view, inline comments [<a class="video-ref" href="https://www.youtube.com/watch?v=3HqN-YS8eso&amp;t=793s" target="_blank" rel="noopener noreferrer" title="Getting Started With Open Source &amp; GitHub · Play at 13:13">3HqN-YS8eso @ 13:13–13:54</a>]</li>
+<li><strong>Actions</strong>: CI/CD with YAML workflows triggered on any GitHub event (push, issue opened/edited, label added, cron schedules); ~6,000 free marketplace actions</li>
+<li><strong>Security</strong>: Security advisories and scanning</li>
+<li><strong>Insights</strong>: Community health — description, README, code of conduct, contributing file (missing ones are contribution opportunities)</li>
+<li><strong>Discussions</strong>: Beta, forum-like threaded conversations with answered marking and activity stats</li>
+<li><strong>Projects</strong>: Trello-like kanban, custom columns, notes convertible to issues</li>
+<li><strong>Wiki</strong>: Itself a git repo; author now prefers a <code>/docs</code> folder so docs go through PR review</li>
+</ul>
+<h3 id="sec-github-codespaces">GitHub Codespaces</h3>
+<p>Press <code>.</code> on a repository to open VS Code in the browser with the entire repo, extension installation, debugging, and running the app. Docker-backed with language runtimes and databases preconfigured — no powerful machine or correct local toolchain needed. Reads a &quot;dotfiles&quot; repo in your account to replicate your packages, VS Code plugins, and git config [<a class="video-ref" href="https://www.youtube.com/watch?v=v7EARuYSh7I&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Run VSCode In Web-Github Codespaces Introduction · Play at 0:00">v7EARuYSh7I @ 0:00–0:58</a>],.</p>
+<h3 id="sec-contributing-via-the-github-ui-no-local-setup">Contributing via the GitHub UI (No Local Setup)</h3>
+<p>Find the file to change, hit the edit button — GitHub automatically forks the project and writes your proposed change to a new branch in your fork — add a sensible title, hit &quot;Propose change,&quot; and GitHub pre-populates the pull request page. Commits pushed to the PR's branch while it's open are added automatically.</p>
+<h2 id="sec-5-open-source-what-it-means-and-why-it-matters">5. Open Source: What It Means and Why It Matters</h2>
+<h3 id="sec-what-open-source-is">What Open Source Is</h3>
+<p>Open source code is published, shared, public, and supported by a community that uses and improves it. Closed source is none of these (e.g., Linux vs. Windows/macOS; a recipe vs. Coca-Cola&#x27;s secret formula). Not all open source is free — the defining difference is that the code is available to use and improve upon. GitHub is described as &quot;social coding&quot; like social media on steroids: people star, fork, comment, and can contribute changes back [<a class="video-ref" href="https://www.youtube.com/watch?v=o0Pi0966BOM&amp;t=2s" target="_blank" rel="noopener noreferrer" title="Computer Basics: What does &#x27;Open Source&#x27; mean? · Play at 0:02">o0Pi0966BOM @ 0:02–2:34</a>], [<a class="video-ref" href="https://www.youtube.com/watch?v=3HqN-YS8eso&amp;t=28s" target="_blank" rel="noopener noreferrer" title="Getting Started With Open Source &amp; GitHub · Play at 0:28">3HqN-YS8eso @ 0:28–1:30</a>], [<a class="video-ref" href="https://www.youtube.com/watch?v=yzeVMecydCE&amp;t=480s" target="_blank" rel="noopener noreferrer" title="Complete Guide to Open Source - How to Contribute · Play at 8:00">yzeVMecydCE @ 8:00–13:00</a>].</p>
+<h3 id="sec-why-contribute-to-open-source">Why Contribute to Open Source</h3>
+<ul>
+<li><strong>Accelerates technical and soft skills</strong>: Communication, collaboration, documentation — concise explanations are noticeable in interviews. Even a repo named after your username makes you a project maintainer [<a class="video-ref" href="https://www.youtube.com/watch?v=3HqN-YS8eso&amp;t=780s" target="_blank" rel="noopener noreferrer" title="Getting Started With Open Source &amp; GitHub · Play at 13:00">3HqN-YS8eso @ 13:00–24:00</a>], [<a class="video-ref" href="https://www.youtube.com/watch?v=yzeVMecydCE&amp;t=780s" target="_blank" rel="noopener noreferrer" title="Complete Guide to Open Source - How to Contribute · Play at 13:00">yzeVMecydCE @ 13:00–24:00</a>].</li>
+<li><strong>Grows your network and visibility</strong>: Recruiters look at GitHub profiles, valuing attitude and collaboration over pure coding skill. Keep your GitHub/LinkedIn/Twitter names consistent so people can join the dots [<a class="video-ref" href="https://www.youtube.com/watch?v=3HqN-YS8eso&amp;t=1320s" target="_blank" rel="noopener noreferrer" title="Getting Started With Open Source &amp; GitHub · Play at 22:00">3HqN-YS8eso @ 22:00–25:00</a>], [<a class="video-ref" href="https://www.youtube.com/watch?v=yzeVMecydCE&amp;t=1020s" target="_blank" rel="noopener noreferrer" title="Complete Guide to Open Source - How to Contribute · Play at 17:00">yzeVMecydCE @ 17:00–20:00</a>].</li>
+<li><strong>Helps the community and yourself</strong>: Fixing missing documentation steps helps others and you later when you forget a step [<a class="video-ref" href="https://www.youtube.com/watch?v=yzeVMecydCE&amp;t=780s" target="_blank" rel="noopener noreferrer" title="Complete Guide to Open Source - How to Contribute · Play at 13:00">yzeVMecydCE @ 13:00–17:00</a>].</li>
+</ul>
+<h3 id="sec-finding-projects-to-contribute-to">Finding Projects to Contribute To</h3>
+<ul>
+<li>Filter GitHub-wide issues by label (e.g., <code>good first issue</code>, <code>first-timers-only</code>, <code>Octoberfest</code>) and technology [<a class="video-ref" href="https://www.youtube.com/watch?v=3HqN-YS8eso&amp;t=466s" target="_blank" rel="noopener noreferrer" title="Getting Started With Open Source &amp; GitHub · Play at 7:46">3HqN-YS8eso @ 7:46–8:07</a>],.</li>
+<li>Use projects you already encounter (bugs or missing docs you noticed)</li>
+<li>Follow recommendations on Twitter</li>
+<li>Search a project's code for forgotten TODOs and raise issues for them</li>
+<li><strong>Before committing effort</strong>, check a project&#x27;s closed issues and closed (unmerged) pull requests to see if they were closed in a friendly, inclusive way [<a class="video-ref" href="https://www.youtube.com/watch?v=3HqN-YS8eso&amp;t=477s" target="_blank" rel="noopener noreferrer" title="Getting Started With Open Source &amp; GitHub · Play at 7:57">3HqN-YS8eso @ 7:57–8:27</a>].</li>
+<li><strong>Always raise an issue first</strong> to start the conversation before doing the work.</li>
+</ul>
+<h3 id="sec-open-source-as-career-strategy">Open Source as Career Strategy</h3>
+<p>GitHub Sponsors works like Patreon but takes no commission (sponsor $10, recipient gets $10; GitHub ran a matching program doubling donations for a while). Sponsorship is available in 34+ regions (growing). Indirect income: your GitHub profile becomes your CV — recruiters want to see real collaboration and communication, not just code; attitude matters more than current skill. Teams succeed or fail together — no rock-star developers — so visible issue/PR participation is what employers look for [<a class="video-ref" href="https://www.youtube.com/watch?v=3HqN-YS8eso&amp;t=1341s" target="_blank" rel="noopener noreferrer" title="Getting Started With Open Source &amp; GitHub · Play at 22:21">3HqN-YS8eso @ 22:21–27:27</a>],.</p>
+<p><strong>Rhythm advice</strong>: Open source is a marathon, like brushing teeth — contribute little and often rather than cramming a weekend then disappearing for six months; better for learning, profile, and mental health [<a class="video-ref" href="https://www.youtube.com/watch?v=3HqN-YS8eso&amp;t=1485s" target="_blank" rel="noopener noreferrer" title="Getting Started With Open Source &amp; GitHub · Play at 24:45">3HqN-YS8eso @ 24:45–26:16</a>], [<a class="video-ref" href="https://www.youtube.com/watch?v=yzeVMecydCE&amp;t=1200s" target="_blank" rel="noopener noreferrer" title="Complete Guide to Open Source - How to Contribute · Play at 20:00">yzeVMecydCE @ 20:00–24:00</a>].</p>
+<h3 id="sec-being-a-maintainer">Being a Maintainer</h3>
+<p>Everyone with a public repo is already a maintainer. Good practice for communication/networking from the other side. Projects are never &quot;ready&quot;; people like joining early to shape direction. Make the project inviting via Insights → Community (description, README, code of conduct, issue/PR templates, license). Respond within ~12 hours (even just &quot;busy, will reply this weekend&quot;). Get discovered by participating in others' conversations.</p>
+<h3 id="sec-pull-request-efficiency-tips">Pull Request Efficiency Tips</h3>
+<ul>
+<li>Keep PRs small and concise — maintainers prefer many small mergeable PRs over one huge one.</li>
+<li>Reference the related issue with <code>closes #123</code> or <code>fixes #123</code> so merging auto-closes it</li>
+<li>For early feedback, open the PR but convert it to a Draft (under Reviewers) so the community knows it's not ready for final review</li>
+<li>Task lists in issues/PRs show progress counts (e.g., 4 of 4 done) helping maintainers scan what's reviewable.</li>
+</ul>
+<h3 id="sec-markdown-for-github-communication">Markdown for GitHub Communication</h3>
+<p>Markdown is used everywhere on GitHub (issues, PRs, comments, READMEs, wiki). Key syntax:</p>
+<ul>
+<li><code>#</code> through <code>######</code> for headings (h1–h6)</li>
+<li><code>**bold**</code>, <code>*italic*</code>, <code>~~strikethrough~~</code></li>
+<li>Unordered and nested lists, ordered lists (trick: number every item <code>1.</code> so GitHub auto-numbers and reordering needs no renumbering)</li>
+<li>Task/progress lists with <code>[ ]</code> and <code>[x]</code> that show completion counts</li>
+<li>Links, images, <code>@mentions</code> (extra notification)</li>
+<li>Code blocks: inline with single backticks, fenced with triple backticks on their own lines, language name on the opening line for syntax highlighting</li>
+<li>Diff fences (<code> ```diff</code> with <code>-</code> and <code>+</code> lines) show before/after in one block — so powerful that a suggested diff in a PR inline comment can be accepted by the reviewer, applying it directly to the branch,.</li>
+</ul>
+<h2 id="sec-6-continuous-integration">6. Continuous Integration</h2>
+<p>Continuous integration is a practice where the team continuously integrates small changes into the codebase. After each change (e.g., a pushed feature branch / pull request), a test suite runs automatically in a consistent environment — your machine can&#x27;t be guaranteed identical to teammates&#x27; — giving everyone confidence. Passing tests let you continue; failing tests make fixing the code your responsibility before further development, catching bugs early [<a class="video-ref" href="https://www.youtube.com/watch?v=_zCyLT33moA&amp;t=1s" target="_blank" rel="noopener noreferrer" title="What is Continuous Integration? · Play at 0:01">_zCyLT33moA @ 0:01–1:45</a>].</p>
+<h3 id="sec-ci-cd-tools-for-mlops-engineers">CI/CD Tools for MLOps Engineers</h3>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Jenkins</strong></td>
+<td>Open source, highly customizable, huge community, 3,000+ companies incl. Facebook, Twitch, Udemy, LinkedIn</td>
+</tr>
+<tr>
+<td><strong>Travis CI</strong></td>
+<td>Cloud-based, popular in open source, easy setup, integrates with GitHub/Bitbucket/GitLab</td>
+</tr>
+<tr>
+<td><strong>CircleCI</strong></td>
+<td>Cloud-based, easy, scalable, popular with startups</td>
+</tr>
+<tr>
+<td><strong>GitLab CI</strong></td>
+<td>Integrated into the GitLab platform</td>
+</tr>
+<tr>
+<td><strong>Azure DevOps</strong></td>
+<td>Microsoft, for Azure-centric organizations, wide third-party integrations</td>
+</tr>
+<tr>
+<td><strong>GitHub Actions</strong></td>
+<td>Natural fit if already using GitHub; author's favorite</td>
+</tr>
+</tbody>
+</table>
+<p>Advice: learn at least one — start with GitHub Actions, CircleCI, or Jenkins [<a class="video-ref" href="https://www.youtube.com/watch?v=5tjk-wecXLc&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Top 6 CI/CD Tools for MLOPS Engineers · Play at 0:00">5tjk-wecXLc @ 0:00–2:10</a>].</p>
+<h2 id="sec-7-editor-setup-sublime-text">7. Editor Setup: Sublime Text</h2>
+<h3 id="sec-installing-package-control">Installing Package Control</h3>
+<p>Package Control enables easy installation of any package. Copy the Sublime Text 3 install code, paste into the console (<code>Ctrl+``), press Enter, and restart Sublime. Access the command palette with </code>Cmd+Shift+P<code>(Mac) or</code>Ctrl+Shift+P` (Windows) to install packages [<a class="video-ref" href="https://www.youtube.com/watch?v=CDw_NRuOqEQ&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Making Sublime Awesome: Installing Package Control (1/13) · Play at 0:00">CDw_NRuOqEQ @ 0:00–1:41</a>].</p>
+<h3 id="sec-appearance-and-preferences">Appearance and Preferences</h3>
+<p><strong>Material Theme</strong>: Install via command palette (Cmd+Shift+P → Install Package), then append two required lines to settings (Cmd+,). Settings apply live [<a class="video-ref" href="https://www.youtube.com/watch?v=FHYmRoDab_4&amp;t=1s" target="_blank" rel="noopener noreferrer" title="Making Sublime Awesome: The Material Theme (2/13) · Play at 0:01">FHYmRoDab_4 @ 0:01–1:27</a>].</p>
+<p><strong>Color schemes</strong>: Install the ColorSublime package to browse and preview themes. The author uses the Facebook theme, then modifies the background to match the sidebar [<a class="video-ref" href="https://www.youtube.com/watch?v=Kfa21G5AaCk&amp;t=1s" target="_blank" rel="noopener noreferrer" title="Making Sublime Awesome: Color Scheme (3/13) · Play at 0:01">Kfa21G5AaCk @ 0:01–1:01</a>], [<a class="video-ref" href="https://www.youtube.com/watch?v=kcRein9WeKg&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Making Sublime Awesome: Modifying the color scheme (4/13) · Play at 0:00">kcRein9WeKg @ 0:00–1:23</a>].</p>
+<p>To modify a color scheme: Preferences → Browse Packages, open the scheme's <code>.tmTheme</code> XML file (e.g., <code>Facebook.tmTheme</code>), edit color values (background set to black, or hex <code>263238</code> from the Material theme&#x27;s GitHub page to match the sidebar); changes reflect instantly [<a class="video-ref" href="https://www.youtube.com/watch?v=kcRein9WeKg&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Making Sublime Awesome: Modifying the color scheme (4/13) · Play at 0:00">kcRein9WeKg @ 0:00–1:23</a>].</p>
+<p><strong>Preferences</strong>: Copy any setting from the default preferences file (Preferences menu) into the user file and change its value. Recommended settings:</p>
+<ul>
+<li><code>font_size</code>: 17</li>
+<li><code>line_padding_bottom</code>: 5 (for breathing room)</li>
+<li><code>translate_tabs_to_spaces</code>: true with <code>tab_size</code>: 4 (helps version control) [<a class="video-ref" href="https://www.youtube.com/watch?v=HCNtkWeEH-I&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Making Sublime Awesome: Additional options (5/13) · Play at 0:00">HCNtkWeEH-I @ 0:00–2:03</a>].</li>
+</ul>
+<p><strong>Coding font</strong>: Vera Code is recommended — download from its GitHub page, then set <code>&quot;font_face&quot;: &quot;Vera Code&quot;</code> in settings. Rendering is smoother and readability improves while coding [<a class="video-ref" href="https://www.youtube.com/watch?v=Xuo1M-XTso8&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Making Sublime Awesome: The perfect font (6/13) · Play at 0:00">Xuo1M-XTso8 @ 0:00–0:57</a>].</p>
+<h3 id="sec-productivity-tips">Productivity Tips</h3>
+<ul>
+<li><strong>Collapsible code blocks</strong>: Hover over the sidebar gutter to see downward arrows; click to close and reopen code blocks, taming long pages [<a class="video-ref" href="https://www.youtube.com/watch?v=3b0vhMcHvac&amp;t=7s" target="_blank" rel="noopener noreferrer" title="Sublime Tips: Collapsible Code Blocks · Play at 0:07">3b0vhMcHvac @ 0:07–0:47</a>], [<a class="video-ref" href="https://www.youtube.com/watch?v=TWhLZpuyxbs&amp;t=4s" target="_blank" rel="noopener noreferrer" title="Sublime Tips: Collapsible Code Blocks · Play at 0:04">TWhLZpuyxbs @ 0:04–0:46</a>].</li>
+<li><strong>Delete a line</strong>: <code>Ctrl+Shift+K</code> (or <code>Cmd+Shift+K</code> on Mac) [<a class="video-ref" href="https://www.youtube.com/watch?v=83_JFg3JtT8&amp;t=4s" target="_blank" rel="noopener noreferrer" title="Sublime Tips: Deleting Lines · Play at 0:04">83_JFg3JtT8 @ 0:04</a>].</li>
+<li><strong>Jump to line</strong>: Open command palette (<code>Ctrl+P</code> / <code>Cmd+P</code>), type a colon then the line number (e.g., <code>:109</code>) and hit Enter [<a class="video-ref" href="https://www.youtube.com/watch?v=Cr6okN1wBDQ&amp;t=4s" target="_blank" rel="noopener noreferrer" title="Sublime Tips: Jump To Line · Play at 0:04">Cr6okN1wBDQ @ 0:04–0:32</a>].</li>
+<li><strong>Sidebar projects</strong>: Drag a folder into the sidebar to open it as a project, enabling browsing and command-palette file search [<a class="video-ref" href="https://www.youtube.com/watch?v=WY_GoUsjuVk&amp;t=4s" target="_blank" rel="noopener noreferrer" title="Sublime Tips: Sidebar Projects · Play at 0:04">WY_GoUsjuVk @ 0:04–0:31</a>].</li>
+<li><strong>Stored keywords</strong>: Sublime stores variables/keywords for quick access; <code>Ctrl+Space</code> manually brings up the completion list [<a class="video-ref" href="https://www.youtube.com/watch?v=RjxvFQ6aDao&amp;t=4s" target="_blank" rel="noopener noreferrer" title="Sublime Tips: Stored Keywords · Play at 0:04">RjxvFQ6aDao @ 0:04–0:31</a>].</li>
+</ul>
+<h3 id="sec-syntax-highlighting-packages">Syntax Highlighting Packages</h3>
+<p>Install language-specific packages via Package Control:</p>
+<ul>
+<li><strong>Sass</strong>: Adds highlighting (and icon change) for <code>.scss</code>/<code>.sass</code> files [<a class="video-ref" href="https://www.youtube.com/watch?v=LPo_xSDiEE0&amp;t=1s" target="_blank" rel="noopener noreferrer" title="Making Sublime Awesome: Sass highlighting (9/13) · Play at 0:01">LPo_xSDiEE0 @ 0:01–1:09</a>].</li>
+<li><strong>Blade</strong> (Laravel): <code>Laravel Blade Highlighter</code> package — close and reopen <code>.blade.php</code> files to get highlighting [<a class="video-ref" href="https://www.youtube.com/watch?v=LPpP89JdMRA&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Making Sublime Awesome: Blade Syntax Highlighting (8/13) · Play at 0:00">LPpP89JdMRA @ 0:00–1:13</a>].</li>
+<li><strong>Twig</strong> (PHP template engine): Tab completion for both PHP and Twig constructs (typing <code>for</code> + Tab completes a for loop) [<a class="video-ref" href="https://www.youtube.com/watch?v=sLGpeoM3ctI&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Making Sublime Awesome: Twig package (10/13) · Play at 0:00">sLGpeoM3ctI @ 0:00–1:23</a>].</li>
+</ul>
+<h3 id="sec-emmet-for-html-productivity">Emmet for HTML Productivity</h3>
+<p>Install via Package Control, restart Sublime. Typing <code>!</code> and Tab generates a full HTML document layout. Supports CSS-selector-like abbreviations with multipliers (e.g., <code>.large-5.columns*2</code> for Foundation grids) expanded with Tab, and generates forms, submit buttons, text fields, textareas. One of the most-used plugins for front-end speed [<a class="video-ref" href="https://www.youtube.com/watch?v=XkDQkF7xZiI&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Making Sublime Awesome: Emmet (11/13) · Play at 0:00">XkDQkF7xZiI @ 0:00–1:52</a>].</p>
+<h3 id="sec-docblocker">DocBlocker</h3>
+<p>Type <code>/**</code> and press Enter — generates DocBlocks (documentation comments useful for API docs). Infers parameter types (e.g., detects a boolean default of false); you fill in return type and description [<a class="video-ref" href="https://www.youtube.com/watch?v=ekYSUFZQBoQ&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Making Sublime Awesome: Docblock generation (12/13) · Play at 0:00">ekYSUFZQBoQ @ 0:00–1:25</a>].</p>
+<h2 id="sec-8-editorconfig-cross-editor-consistency">8. EditorConfig: Cross-Editor Consistency</h2>
+<h3 id="sec-properties-part-2-3">Properties (Part 2/3)</h3>
+<p>Create a <code>.editorconfig</code> file and set <code>root=true</code> to mark the topmost config. Target all files with <code>[*]</code>. Useful properties:</p>
+<ul>
+<li><code>charset=utf-8</code></li>
+<li><code>indent_style</code> (space or tab)</li>
+<li><code>indent_size</code> (e.g., 2)</li>
+<li><code>trim_trailing_whitespace=true</code> (avoids messy, larger files)</li>
+<li><code>insert_final_newline=true</code> [<a class="video-ref" href="https://www.youtube.com/watch?v=5eOCn7KTac4&amp;t=0s" target="_blank" rel="noopener noreferrer" title="EditorConfig Basics: Properties (Part 2/3) · Play at 0:00">5eOCn7KTac4 @ 0:00–1:44</a>].</li>
+</ul>
+<h3 id="sec-patterns-part-3-3">Patterns (Part 3/3)</h3>
+<p>Besides a global <code>[*]</code> section, patterns wrapped in square brackets target specific files:</p>
+<ul>
+<li><code>[*.js]</code> and <code>[*.css]</code> sections with different properties</li>
+<li><code>[js/*.js]</code> targets a directory (won't match JS files outside that directory — leave prefix off for that)</li>
+</ul>
+<p>Example: global <code>charset=utf-8</code>, <code>insert_final_newline</code>, <code>trim_trailing_whitespace</code> for all files, then <code>indent_style=space</code>/<code>indent_size=2</code> for JS but <code>indent_style=tab</code> or <code>indent_size=4</code> for CSS [<a class="video-ref" href="https://www.youtube.com/watch?v=NyhIcUbyj6U&amp;t=0s" target="_blank" rel="noopener noreferrer" title="EditorConfig Basics: Patterns (Part 3/3) · Play at 0:00">NyhIcUbyj6U @ 0:00–1:19</a>].</p>
+<h3 id="sec-editorconfig-in-the-sublime-workflow">EditorConfig in the Sublime Workflow</h3>
+<p>Install the EditorConfig package via Package Control, then commit a <code>.editorconfig</code> dot-file with your project so standards travel with the code — important for open source projects where contributors won't have your personal settings (e.g., <code>translate_tabs_to_spaces</code>) configured. Set <code>root=true</code>, <code>indent_style=space</code>, <code>indent_size=4</code>, <code>end_of_line=lf</code>, <code>insert_final_newline=true</code>, and <code>[*]</code> to apply to all files. With the plugin enabled, behavior applies automatically: tabs become spaces on reopen, and saving inserts a final newline [<a class="video-ref" href="https://www.youtube.com/watch?v=uXtbooBIggM&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Making Sublime Awesome: EditorConfig (13/13) · Play at 0:00">uXtbooBIggM @ 0:00–1:51</a>].</p>
+<h2 id="sec-9-vs-code-keyboard-shortcuts">9. VS Code Keyboard Shortcuts</h2>
+<h3 id="sec-top-20-shortcuts">Top 20 Shortcuts</h3>
+<p>The rationale: keeping hands on the keyboard beats mouse round-trips that add up over a year (Vim users cite the same reason) [<a class="video-ref" href="https://www.youtube.com/watch?v=4xA5JePvCJc&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Top 20 VS Code Shortcuts · Play at 0:00">4xA5JePvCJc @ 0:00–17:00</a>].</p>
+<p><strong>Layout</strong>: Toggle sidebar <code>Cmd/Ctrl+B</code>, toggle built-in terminal <code>Ctrl+``, settings </code>Cmd/Ctrl+,` (changes apply immediately) [<a class="video-ref" href="https://www.youtube.com/watch?v=4xA5JePvCJc&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Top 20 VS Code Shortcuts · Play at 0:00">4xA5JePvCJc @ 0:00–17:00</a>].</p>
+<p><strong>Files</strong>: Quick open <code>Cmd/Ctrl+P</code>, cycle open files <code>Ctrl+Tab</code> (add Shift to go backwards), split editor <code>Cmd/Ctrl+backslash</code> (customizable grid), close file <code>Cmd/Ctrl+W</code> [<a class="video-ref" href="https://www.youtube.com/watch?v=4xA5JePvCJc&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Top 20 VS Code Shortcuts · Play at 0:00">4xA5JePvCJc @ 0:00–17:00</a>].</p>
+<p><strong>Search</strong>: <code>Cmd/Ctrl+F</code> in-file search, <code>Cmd/Ctrl+H</code> replace (populates from selection, replace-all with <code>Cmd/Ctrl+Enter</code>), <code>Cmd/Ctrl+Shift+F</code> global search, <code>Cmd/Ctrl+Shift+H</code> global replace [<a class="video-ref" href="https://www.youtube.com/watch?v=4xA5JePvCJc&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Top 20 VS Code Shortcuts · Play at 0:00">4xA5JePvCJc @ 0:00–17:00</a>].</p>
+<p><strong>Command palette</strong>: <code>Cmd/Ctrl+Shift+P</code> — runs any command, the fail-safe when you forget a shortcut [<a class="video-ref" href="https://www.youtube.com/watch?v=4xA5JePvCJc&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Top 20 VS Code Shortcuts · Play at 0:00">4xA5JePvCJc @ 0:00–17:00</a>].</p>
+<p><strong>Code editing</strong>: <code>Cmd/Ctrl+/</code> toggles comments (context-aware, e.g. correct JSX comment style); <code>Option+left/right</code> moves word by word, <code>Cmd+left/right</code> line start/end (Home/End on Windows), <code>Shift+Cmd+up/down</code> file start/end (Ctrl+Home/End on Windows); copy/cut work on the whole line without selection; <code>Option+Shift+up/down</code> duplicates a line; multiple cursors via <code>Option+click</code> or <code>Ctrl/Cmd+Option+Shift+down</code>; <code>Cmd/Ctrl+D</code> selects the word under the cursor, <code>Cmd/Ctrl+Shift+L</code> selects every instance with multiple cursors, <code>F2</code> renames a symbol intelligently across references; <code>Cmd+click</code> jumps to a function definition; <code>Cmd+K</code> then <code>Z</code> toggles Zen mode (distraction-free) [<a class="video-ref" href="https://www.youtube.com/watch?v=4xA5JePvCJc&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Top 20 VS Code Shortcuts · Play at 0:00">4xA5JePvCJc @ 0:00–17:00</a>].</p>
+<h3 id="sec-extended-productivity-shortcuts">Extended Productivity Shortcuts</h3>
+<p><strong>Open/view</strong>: Command palette <code>Cmd+Shift+P</code> (run anything: new file/folder/terminal, theme, settings, Python interpreter; Esc to close), settings <code>Cmd+,</code>, close tab <code>Cmd+W</code>, toggle terminal <code>Ctrl+`` (even on Mac), toggle sidebar </code>Cmd+B<code>, new window </code>Cmd+Shift+N` [<a class="video-ref" href="https://www.youtube.com/watch?v=Xa5EU-qAv-I&amp;t=0s" target="_blank" rel="noopener noreferrer" title="VSCode Keyboard Shortcuts For Productivity · Play at 0:00">Xa5EU-qAv-I @ 0:00–15:03</a>].</p>
+<p><strong>Files</strong>: Focus sidebar <code>Cmd+Shift+E</code> with arrows to navigate, <code>Cmd+Down</code>/<code>Cmd+Up</code> to open/close folders and open files (single Enter renames instead); preview mode — unmodified files close automatically when another opens (circle icon marks unsaved changes; disable via 'enable preview' setting); <code>Ctrl+Tab</code> cycles tabs (PageUp/PageDown for first/last); <code>Cmd+Shift+T</code> reopens closed tabs; quick open <code>Cmd+P</code>, hold <code>Cmd+Enter</code> (or <code>Ctrl+Enter</code> from sidebar) to open a file split to the side; <code>Cmd+N</code> new file, <code>Cmd+S</code> save, delete file from sidebar context key; <code>Cmd+plus/minus</code> zoom; <code>Cmd+backslash</code> splits editor [<a class="video-ref" href="https://www.youtube.com/watch?v=Xa5EU-qAv-I&amp;t=0s" target="_blank" rel="noopener noreferrer" title="VSCode Keyboard Shortcuts For Productivity · Play at 0:00">Xa5EU-qAv-I @ 0:00–15:03</a>].</p>
+<p><strong>Code editing</strong>: <code>Cmd+Left/Right</code> line start/end (Home/End), <code>Option+Left/Right</code> word/entity jumps, <code>Cmd+Down/Up</code> file end/start; copy/cut/paste anywhere on line (<code>Cmd+C</code>/<code>X</code>/<code>V</code>); <code>Option+Up/Down</code> moves a line, <code>Shift+Option+Up/Down</code> copies it up/down; <code>Shift+Cmd+K</code> deletes a line; <code>Cmd+Enter</code> inserts a line below without breaking the current one; <code>Shift+Cmd+backslash</code> jumps to matching bracket; <code>Cmd+/</code> line comment, <code>Shift+Option+A</code> block comment; selection with Shift (combine with Option for word-wise, <code>Shift+Cmd+Right</code> for whole line); <code>Cmd+D</code> selects next instance of the word (type to edit all, Esc returns to one cursor), <code>Option+click</code> adds multiple cursors; <code>Cmd+Shift+O</code> jumps to a symbol/function by name. Advice: avoid the mouse — counterproductive at first but makes you faster [<a class="video-ref" href="https://www.youtube.com/watch?v=Xa5EU-qAv-I&amp;t=0s" target="_blank" rel="noopener noreferrer" title="VSCode Keyboard Shortcuts For Productivity · Play at 0:00">Xa5EU-qAv-I @ 0:00–15:03</a>].</p>
+<h2 id="sec-10-live-reload-debugging-and-cloud-development">10. Live Reload, Debugging, and Cloud Development</h2>
+<h3 id="sec-live-server-live-reload">Live-Server Live Reload</h3>
+<p>Live-Server is an npm module (requires Node.js) that serves the current folder — typing <code>live-server</code> serves <code>index.html</code> automatically, CSS changes live-reload in the browser, and going up a level shows a folder view where clicking into any directory serves its <code>index.html</code>. Install with <code>npm install -g live-server</code>; if that fails, clone the repo and run <code>npm install -g</code> inside it to install it manually as a global node module [<a class="video-ref" href="https://www.youtube.com/watch?v=q78u9lBXvj0&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Live Reload Sublime, Chrome, Anything - Fast and easy with Live-Server · Play at 0:00">q78u9lBXvj0 @ 0:00–1:06</a>].</p>
+<h3 id="sec-chrome-devtools-sources-tab">Chrome DevTools Sources Tab</h3>
+<p>Open DevTools (<code>Cmd+Option+I</code>) and go to Sources, which lists every public document the page loaded. Its real power is breakpoints: click a line number, refresh, and execution pauses there (&#x27;paused&#x27; state), letting you inspect other tabs and step through code to see the big picture at a specific moment. Breakpoints can be set on a specific line, on a JavaScript event, or on DOM manipulation — a versatile debugging tool as programs grow harder to debug by reading [<a class="video-ref" href="https://www.youtube.com/watch?v=CoESC2XGZLg&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Chrome Dev Tools: Sources Tab · Play at 0:00">CoESC2XGZLg @ 0:00–1:39</a>].</p>
+<h3 id="sec-github-codespaces-2">GitHub Codespaces</h3>
+<p>Open VS Code in the browser directly from GitHub — press <code>.</code> on a repository to load the full editor with the entire repo, extension installation, debugging, adding files, and running the app to see output. Requires Codespaces access; organizations enable it with billing options shown in settings [<a class="video-ref" href="https://www.youtube.com/watch?v=v7EARuYSh7I&amp;t=0s" target="_blank" rel="noopener noreferrer" title="Run VSCode In Web-Github Codespaces Introduction · Play at 0:00">v7EARuYSh7I @ 0:00–0:58</a>].</p>
+</article></div><aside class="report-outline"><details open><summary>On this page</summary><nav aria-label="Report sections"><ul><li class="level-0"><a href="#sec-1-command-line-fundamentals">1. Command-Line Fundamentals</a></li><li class="level-1"><a href="#sec-why-the-command-line">Why the Command Line?</a></li><li class="level-1"><a href="#sec-terminology">Terminology</a></li><li class="level-1"><a href="#sec-essential-keyboard-shortcuts">Essential Keyboard Shortcuts</a></li><li class="level-1"><a href="#sec-core-navigation-and-file-commands">Core Navigation and File Commands</a></li><li class="level-0"><a href="#sec-2-git-and-github-fundamentals">2. Git and GitHub Fundamentals</a></li><li class="level-1"><a href="#sec-what-git-is">What Git Is</a></li><li class="level-1"><a href="#sec-installation-and-configuration">Installation and Configuration</a></li><li class="level-1"><a href="#sec-how-commits-work">How Commits Work</a></li><li class="level-1"><a href="#sec-crafting-the-perfect-commit">Crafting the Perfect Commit</a></li><li class="level-1"><a href="#sec-core-git-commands">Core Git Commands</a></li><li class="level-1"><a href="#sec-inspecting-history">Inspecting History</a></li><li class="level-1"><a href="#sec-gitignore">.gitignore</a></li><li class="level-0"><a href="#sec-3-branching-merging-and-history-rewriting">3. Branching, Merging, and History Rewriting</a></li><li class="level-1"><a href="#sec-branch-mechanics">Branch Mechanics</a></li><li class="level-1"><a href="#sec-integrating-branches-merge-vs-rebase">Integrating Branches: Merge vs. Rebase</a></li><li class="level-1"><a href="#sec-merge-conflicts">Merge Conflicts</a></li><li class="level-1"><a href="#sec-undoing-commits-safely">Undoing Commits Safely</a></li><li class="level-0"><a href="#sec-4-github-repositories-workflow-and-platform-features">4. GitHub: Repositories, Workflow, and Platform Features</a></li><li class="level-1"><a href="#sec-creating-and-navigating-a-github-repository">Creating and Navigating a GitHub Repository</a></li><li class="level-1"><a href="#sec-cloning-and-working-locally">Cloning and Working Locally</a></li><li class="level-1"><a href="#sec-the-github-workflow-5-steps">The GitHub Workflow (5 Steps)</a></li><li class="level-1"><a href="#sec-the-open-source-workflow-fork-and-pull">The Open-Source Workflow (Fork and Pull)</a></li><li class="level-1"><a href="#sec-github-ui-tabs">GitHub UI Tabs</a></li><li class="level-1"><a href="#sec-github-codespaces">GitHub Codespaces</a></li><li class="level-1"><a href="#sec-contributing-via-the-github-ui-no-local-setup">Contributing via the GitHub UI (No Local Setup)</a></li><li class="level-0"><a href="#sec-5-open-source-what-it-means-and-why-it-matters">5. Open Source: What It Means and Why It Matters</a></li><li class="level-1"><a href="#sec-what-open-source-is">What Open Source Is</a></li><li class="level-1"><a href="#sec-why-contribute-to-open-source">Why Contribute to Open Source</a></li><li class="level-1"><a href="#sec-finding-projects-to-contribute-to">Finding Projects to Contribute To</a></li><li class="level-1"><a href="#sec-open-source-as-career-strategy">Open Source as Career Strategy</a></li><li class="level-1"><a href="#sec-being-a-maintainer">Being a Maintainer</a></li><li class="level-1"><a href="#sec-pull-request-efficiency-tips">Pull Request Efficiency Tips</a></li><li class="level-1"><a href="#sec-markdown-for-github-communication">Markdown for GitHub Communication</a></li><li class="level-0"><a href="#sec-6-continuous-integration">6. Continuous Integration</a></li><li class="level-1"><a href="#sec-ci-cd-tools-for-mlops-engineers">CI/CD Tools for MLOps Engineers</a></li><li class="level-0"><a href="#sec-7-editor-setup-sublime-text">7. Editor Setup: Sublime Text</a></li><li class="level-1"><a href="#sec-installing-package-control">Installing Package Control</a></li><li class="level-1"><a href="#sec-appearance-and-preferences">Appearance and Preferences</a></li><li class="level-1"><a href="#sec-productivity-tips">Productivity Tips</a></li><li class="level-1"><a href="#sec-syntax-highlighting-packages">Syntax Highlighting Packages</a></li><li class="level-1"><a href="#sec-emmet-for-html-productivity">Emmet for HTML Productivity</a></li><li class="level-1"><a href="#sec-docblocker">DocBlocker</a></li><li class="level-0"><a href="#sec-8-editorconfig-cross-editor-consistency">8. EditorConfig: Cross-Editor Consistency</a></li><li class="level-1"><a href="#sec-properties-part-2-3">Properties (Part 2/3)</a></li><li class="level-1"><a href="#sec-patterns-part-3-3">Patterns (Part 3/3)</a></li><li class="level-1"><a href="#sec-editorconfig-in-the-sublime-workflow">EditorConfig in the Sublime Workflow</a></li><li class="level-0"><a href="#sec-9-vs-code-keyboard-shortcuts">9. VS Code Keyboard Shortcuts</a></li><li class="level-1"><a href="#sec-top-20-shortcuts">Top 20 Shortcuts</a></li><li class="level-1"><a href="#sec-extended-productivity-shortcuts">Extended Productivity Shortcuts</a></li><li class="level-0"><a href="#sec-10-live-reload-debugging-and-cloud-development">10. Live Reload, Debugging, and Cloud Development</a></li><li class="level-1"><a href="#sec-live-server-live-reload">Live-Server Live Reload</a></li><li class="level-1"><a href="#sec-chrome-devtools-sources-tab">Chrome DevTools Sources Tab</a></li><li class="level-1"><a href="#sec-github-codespaces-2">GitHub Codespaces</a></li></ul></nav></details></aside></main></body></html>

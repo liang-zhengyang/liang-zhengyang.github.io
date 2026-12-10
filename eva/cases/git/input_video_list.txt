@@ -1,0 +1,217 @@
+Generate a report based on the following video list.
+
+VIDEO LIST:
+[
+  {
+    "id": "-qty-1U-1_4",
+    "title": "Git & GitHub: Cloning (4/11)"
+  },
+  {
+    "id": "09wR8kYT3t8",
+    "title": "Git & GitHub: Cloning & Working Locally"
+  },
+  {
+    "id": "2GO1a1vgNrc",
+    "title": "Git & GitHub: Branching and the GitHub Workflow"
+  },
+  {
+    "id": "3HqN-YS8eso",
+    "title": "Getting Started With Open Source & GitHub"
+  },
+  {
+    "id": "3b0vhMcHvac",
+    "title": "Sublime Tips: Collapsible Code Blocks"
+  },
+  {
+    "id": "4VY0kHqIqyU",
+    "title": "Git & GitHub: GitHub Workflow for Open Source"
+  },
+  {
+    "id": "4xA5JePvCJc",
+    "title": "Top 20 VS Code Shortcuts"
+  },
+  {
+    "id": "5eOCn7KTac4",
+    "title": "EditorConfig Basics: Properties (Part 2/3)"
+  },
+  {
+    "id": "5tjk-wecXLc",
+    "title": "Top 6 CI/CD Tools for MLOPS Engineers"
+  },
+  {
+    "id": "83_JFg3JtT8",
+    "title": "Sublime Tips: Deleting Lines"
+  },
+  {
+    "id": "CDw_NRuOqEQ",
+    "title": "Making Sublime Awesome: Installing Package Control (1/13)"
+  },
+  {
+    "id": "CUEXZ85l-S4",
+    "title": "Additional Resources for Learning Git and GitHub"
+  },
+  {
+    "id": "CoESC2XGZLg",
+    "title": "Chrome Dev Tools: Sources Tab"
+  },
+  {
+    "id": "Cr6okN1wBDQ",
+    "title": "Sublime Tips: Jump To Line"
+  },
+  {
+    "id": "DR7MLaAKcUk",
+    "title": "Git & GitHub: Introduction (1/11)"
+  },
+  {
+    "id": "FHYmRoDab_4",
+    "title": "Making Sublime Awesome: The Material Theme (2/13)"
+  },
+  {
+    "id": "HCNtkWeEH-I",
+    "title": "Making Sublime Awesome: Additional options (5/13)"
+  },
+  {
+    "id": "JXM7MO2GgGg",
+    "title": "Git & GitHub: How Commits Work"
+  },
+  {
+    "id": "Kfa21G5AaCk",
+    "title": "Making Sublime Awesome: Color Scheme (3/13)"
+  },
+  {
+    "id": "LPo_xSDiEE0",
+    "title": "Making Sublime Awesome: Sass highlighting (9/13)"
+  },
+  {
+    "id": "LPpP89JdMRA",
+    "title": "Making Sublime Awesome: Blade Syntax Highlighting (8/13)"
+  },
+  {
+    "id": "LR5BYZjuXMU",
+    "title": "Creating a New GitHub Repository"
+  },
+  {
+    "id": "NyhIcUbyj6U",
+    "title": "EditorConfig Basics: Patterns (Part 3/3)"
+  },
+  {
+    "id": "PBtApBmgc1M",
+    "title": "Git & GitHub: Rebasing"
+  },
+  {
+    "id": "QmrDht7t2gQ",
+    "title": "Navigating a GitHub Repository - Part 2"
+  },
+  {
+    "id": "RjxvFQ6aDao",
+    "title": "Sublime Tips: Stored Keywords"
+  },
+  {
+    "id": "TI3yVcSahzk",
+    "title": "Setting up Git and GitHub"
+  },
+  {
+    "id": "TWhLZpuyxbs",
+    "title": "Sublime Tips: Collapsible Code Blocks"
+  },
+  {
+    "id": "TfbgO07ZEYE",
+    "title": "Git & GitHub: 2-Step Commit"
+  },
+  {
+    "id": "Uszj_k0DGsg",
+    "title": "Git for Professionals Tutorial - Tools & Concepts for Mastering Version Control with Git"
+  },
+  {
+    "id": "WY_GoUsjuVk",
+    "title": "Sublime Tips: Sidebar Projects"
+  },
+  {
+    "id": "Xa5EU-qAv-I",
+    "title": "VSCode Keyboard Shortcuts For Productivity"
+  },
+  {
+    "id": "XiFYShmnI4k",
+    "title": "Git & GitHub: Undoing Commits"
+  },
+  {
+    "id": "XkDQkF7xZiI",
+    "title": "Making Sublime Awesome: Emmet (11/13)"
+  },
+  {
+    "id": "Xuo1M-XTso8",
+    "title": "Making Sublime Awesome: The perfect font (6/13)"
+  },
+  {
+    "id": "_zCyLT33moA",
+    "title": "What is Continuous Integration?"
+  },
+  {
+    "id": "bbanTh2CoAY",
+    "title": "Git & GitHub: Most Used Git Commands"
+  },
+  {
+    "id": "cII5ItmiYDY",
+    "title": "Navigating a GitHub Repository - Part 1"
+  },
+  {
+    "id": "e2IbNHi4uCI",
+    "title": "Git Branches Tutorial"
+  },
+  {
+    "id": "ekYSUFZQBoQ",
+    "title": "Making Sublime Awesome: Docblock generation (12/13)"
+  },
+  {
+    "id": "hMaxTMc8oco",
+    "title": "Git & GitHub: Settings (5/11)"
+  },
+  {
+    "id": "kcRein9WeKg",
+    "title": "Making Sublime Awesome: Modifying the color scheme (4/13)"
+  },
+  {
+    "id": "o0Pi0966BOM",
+    "title": "Computer Basics: What does 'Open Source' mean?"
+  },
+  {
+    "id": "q78u9lBXvj0",
+    "title": "Live Reload Sublime, Chrome, Anything - Fast and easy with Live-Server"
+  },
+  {
+    "id": "r63f51ce84A",
+    "title": "Git Video Tutorial"
+  },
+  {
+    "id": "sLGpeoM3ctI",
+    "title": "Making Sublime Awesome: Twig package (10/13)"
+  },
+  {
+    "id": "sfT0WrChMrM",
+    "title": "Git & GitHub: Merge Conflicts"
+  },
+  {
+    "id": "tYOl25gyuvk",
+    "title": "Git & GitHub: Merging"
+  },
+  {
+    "id": "uXtbooBIggM",
+    "title": "Making Sublime Awesome: EditorConfig (13/13)"
+  },
+  {
+    "id": "uwAqEzhyjtw",
+    "title": "Command Line Crash Course For Beginners | Terminal Commands"
+  },
+  {
+    "id": "v7EARuYSh7I",
+    "title": "Run VSCode In Web-Github Codespaces Introduction"
+  },
+  {
+    "id": "yXT1ElMEkW8",
+    "title": "1.6: Cloning Repo and Push/Pull - Git and GitHub for Poets"
+  },
+  {
+    "id": "yzeVMecydCE",
+    "title": "Complete Guide to Open Source - How to Contribute"
+  }
+]

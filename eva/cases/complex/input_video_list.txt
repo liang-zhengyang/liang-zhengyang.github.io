@@ -1,0 +1,265 @@
+Generate a report based on the following video list.
+
+VIDEO LIST:
+[
+  {
+    "id": "-T0OKK-R3lA",
+    "title": "Subtracting complex numbers | Imaginary and complex numbers | Precalculus | Khan Academy"
+  },
+  {
+    "id": "0QlJrnRRfW8",
+    "title": "Adding complex numbers and Argand Diagrams | Precalculus | Khan Academy"
+  },
+  {
+    "id": "4-gVIRgZi2U",
+    "title": "Complex exponentials spin"
+  },
+  {
+    "id": "65wYmy8Pf-Y",
+    "title": "Imaginary Numbers Are Real [Part 5: Numbers are Two Dimensional]"
+  },
+  {
+    "id": "6N12840PiOE",
+    "title": "Roots of Complex Numbers Example 4"
+  },
+  {
+    "id": "8PT_ZN8YxVY",
+    "title": "Rewriting Radicals using Complex Numbers"
+  },
+  {
+    "id": "8TPofjGXDR4",
+    "title": "Factoring sum of squares | Imaginary and complex numbers | Precalculus | Khan Academy"
+  },
+  {
+    "id": "9I4QsSV1XDg",
+    "title": "Complex Numbers: Dividing - Ex 2"
+  },
+  {
+    "id": "9Z1uNz__2xA",
+    "title": "Roots of Unity, Example 1"
+  },
+  {
+    "id": "C3QPTCwpIZo",
+    "title": "Example factoring sum of squares | Imaginary and complex numbers | Precalculus | Khan Academy"
+  },
+  {
+    "id": "CNCXNWTqxP4",
+    "title": "Roots of Complex Numbers, Ex 3"
+  },
+  {
+    "id": "DpUmrKOQhAM",
+    "title": "Imaginary Numbers Are Real [Part 12: Riemann's Solution]"
+  },
+  {
+    "id": "Efoeqb6tC88",
+    "title": "Midpoint and distance on complex plane | Imaginary and complex numbers | Precalculus | Khan Academy"
+  },
+  {
+    "id": "Eh_C1wiPuwo",
+    "title": "Complex Numbers: Graphing and Finding the Modulus, Ex 1"
+  },
+  {
+    "id": "HhlD7sX5Tp8",
+    "title": "Roots of Complex Numbers"
+  },
+  {
+    "id": "JoLq9NaLOvI",
+    "title": "Complex Numbers: Dividing - Ex 1"
+  },
+  {
+    "id": "KPSj4-76eEc",
+    "title": "Complex Numbers - Multiplying and Dividing"
+  },
+  {
+    "id": "L0ZHlmOawQQ",
+    "title": "Roots of Complex Numbers, Ex 2"
+  },
+  {
+    "id": "L4v98ZZft68",
+    "title": "Converting Between Polar and Rectangular (Cartesian) Coordinates, Ex 1"
+  },
+  {
+    "id": "M1DEkHGtMfc",
+    "title": "Roots of Complex Numbers - Example 6"
+  },
+  {
+    "id": "MEuPzvh0roM",
+    "title": "Complex Numbers"
+  },
+  {
+    "id": "MO6qU3SCLbM",
+    "title": "DeMoivre's Theorem: Raising a Complex Number to a Power, Ex 1"
+  },
+  {
+    "id": "MiIC7zvBbOI",
+    "title": "Graphing polar coordinates | Precalculus | Khan Academy"
+  },
+  {
+    "id": "PQr0yVq5ysc",
+    "title": "Factor Polynomial Given a Complex / Imaginary Root"
+  },
+  {
+    "id": "QckPmaq4dVk",
+    "title": "Adding and Subtracting Complex (Imaginary) Numbers"
+  },
+  {
+    "id": "QiwfF83NWNA",
+    "title": "Calculating i raised to arbitrary exponents | Precalculus | Khan Academy"
+  },
+  {
+    "id": "QxboPshf__g",
+    "title": "Complex Numbers: Multiplying and Dividing in Polar Form, Ex 2"
+  },
+  {
+    "id": "ROVuhl8wo_g",
+    "title": "Complex Numbers:  Multiplying - Ex 1"
+  },
+  {
+    "id": "SfbjqVyQljk",
+    "title": "Adding complex numbers | Imaginary and complex numbers | Algebra II | Khan Academy"
+  },
+  {
+    "id": "Srdh05cICiE",
+    "title": "DeMoivre's Theorem: Raising a Complex Number to a Power, Ex 3"
+  },
+  {
+    "id": "UU4F8hwnM7s",
+    "title": "Complex Numbers - Graphing, Adding, Subtracting"
+  },
+  {
+    "id": "UlkUFX0rk3Y",
+    "title": "Converting Between Polar and Rectangular (Cartesian) Coordinates, Ex 3"
+  },
+  {
+    "id": "VBl_mOWWAi4",
+    "title": "More Roots of Complex Numbers, Ex 1"
+  },
+  {
+    "id": "VTAsbx5wBaI",
+    "title": "Rewriting Powers of  ' i  '  - Ex 1"
+  },
+  {
+    "id": "VkdXztTFsvM",
+    "title": "Multiplying complex numbers in polar form | Precalculus | Khan Academy"
+  },
+  {
+    "id": "XIYDO_weAVA",
+    "title": "Expressing a Complex Number in Trigonometric or Polar Form, Ex 3"
+  },
+  {
+    "id": "XxP6auFa44M",
+    "title": "Eulers formula magnitude"
+  },
+  {
+    "id": "YHvR8siIiD0",
+    "title": "Imaginary Numbers Are Real [Part 7: Complex Multiplication]"
+  },
+  {
+    "id": "Z8j5RDOibV4",
+    "title": "Dividing complex numbers | Imaginary and complex numbers | Precalculus | Khan Academy"
+  },
+  {
+    "id": "ZQjq-o9ZBek",
+    "title": "The Conjugate Pair Theorem - Example 1"
+  },
+  {
+    "id": "ZvZ_dLlDS0U",
+    "title": "Complex Numbers: Dividing - Ex 3"
+  },
+  {
+    "id": "_HFTRQRpzFM",
+    "title": "Possible number of real roots | Polynomial and rational functions | Algebra II | Khan Academy"
+  },
+  {
+    "id": "_RtTdg3JYOE",
+    "title": "More Roots of Complex Numbers, Ex 2"
+  },
+  {
+    "id": "_VYlcfCL4UA",
+    "title": "Polar Coordinates to Rectangular Coordinates ;  A Quick Example"
+  },
+  {
+    "id": "_fk5hIKP-3k",
+    "title": "The Distance Formula and Finding the Distance Between Two Points - Example 2"
+  },
+  {
+    "id": "d0uyVT3whao",
+    "title": "Polar Coordinates to Rectangular Coordinates ; A Quick Example #2"
+  },
+  {
+    "id": "dbxJ6LD0344",
+    "title": "Complex conjugates example | Imaginary and complex numbers | Precalculus | Khan Academy"
+  },
+  {
+    "id": "ebEwF4kb6pI",
+    "title": "Multiplying complex numbers graphically example: -1-i | Precalculus | Khan Academy"
+  },
+  {
+    "id": "fqwR6RNPJgc",
+    "title": "Multiplying complex numbers graphically example: -3i | Precalculus | Khan Academy"
+  },
+  {
+    "id": "giO5ACdU2LA",
+    "title": "Multiplying by j is rotation"
+  },
+  {
+    "id": "in_dAlpjUKk",
+    "title": "Complex Numbers: Multiplying and Dividing in Polar Form, Ex 1"
+  },
+  {
+    "id": "jORMNbLi_tg",
+    "title": "SAT Math - Question 2, 2016 Edition"
+  },
+  {
+    "id": "lyWaNZ1ERMw",
+    "title": "Dividing complex numbers in polar form | Precalculus | Khan Academy"
+  },
+  {
+    "id": "nyCTm9Ff0E4",
+    "title": "Complex Numbers:  Multiplying - Ex 2"
+  },
+  {
+    "id": "qOh7r8vyUPg",
+    "title": "Roots of Complex Numbers Example 5"
+  },
+  {
+    "id": "rDLDGQMKT3M",
+    "title": "i and Imaginary numbers"
+  },
+  {
+    "id": "rYG1D5lUE4I",
+    "title": "i as the principal root of -1 (a little technical) | Precalculus | Khan Academy"
+  },
+  {
+    "id": "s03qez-6JMA",
+    "title": "Imaginary roots of negative numbers | Imaginary and complex numbers | Precalculus | Khan Academy"
+  },
+  {
+    "id": "tAIxdEVuTZ8",
+    "title": "Expressing a Complex Number in Trigonometric or Polar Form, Ex 2"
+  },
+  {
+    "id": "tbWfxuV-IeE",
+    "title": "Rewriting Powers of  ' i  '  - Ex 2"
+  },
+  {
+    "id": "tl56MgKA3Z8",
+    "title": "Complex Numbers: Convert From Polar to Complex Form, Ex 1"
+  },
+  {
+    "id": "tvXRaZbIjO8",
+    "title": "Subtracting complex numbers | Imaginary and complex numbers | Algebra II | Khan Academy"
+  },
+  {
+    "id": "z2BeA7tJLgc",
+    "title": "Roots of Unity, Ex 2"
+  },
+  {
+    "id": "zd3RyRk6wYI",
+    "title": "Hyperbolic function inspiration | Hyperbolic functions | Precalculus | Khan Academy"
+  },
+  {
+    "id": "znN3Qys8uS4",
+    "title": "Complex Numbers: Graphing and Finding the Modulus, Ex 2"
+  }
+]

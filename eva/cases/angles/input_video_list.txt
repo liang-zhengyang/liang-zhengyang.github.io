@@ -1,0 +1,241 @@
+Generate a report based on the following video list.
+
+VIDEO LIST:
+[
+  {
+    "id": "-qP2831i9Rc",
+    "title": "4 Solving for an angle"
+  },
+  {
+    "id": "0gzSreH8nUI",
+    "title": "Finding more angles | Angles and intersecting lines | Geometry | Khan Academy"
+  },
+  {
+    "id": "2CZrkdtgeNU",
+    "title": "Find measure of vertical angles | Angles and intersecting lines | Geometry | Khan Academy"
+  },
+  {
+    "id": "2WjGD3LZEWo",
+    "title": "Figuring out angles between transversal and parallel lines | Geometry | Khan Academy"
+  },
+  {
+    "id": "2aPwOnFCVkQ",
+    "title": "Law of Cosines, Example 3"
+  },
+  {
+    "id": "2mzuFKCuDg4",
+    "title": "Identify the angle example | Geometry | 4th grade | Khan Academy"
+  },
+  {
+    "id": "6qJRnZY5Ee0",
+    "title": "Law of Cosine Involving a Paralleogram"
+  },
+  {
+    "id": "6vRgqB0PSXE",
+    "title": "Naming angles exercise example | Geometry | 4th grade | Khan Academy"
+  },
+  {
+    "id": "7pqZj-83BuI",
+    "title": "12 Missing angle alternate solution"
+  },
+  {
+    "id": "92aLiyeQj0w",
+    "title": "Measuring angles in degrees | Angles and intersecting lines | Geometry | Khan Academy"
+  },
+  {
+    "id": "ALhv3Rlydig",
+    "title": "Acute right and obtuse angles | Angles and intersecting lines | Geometry | Khan Academy"
+  },
+  {
+    "id": "D9g9zMQu5C4",
+    "title": "Types of Angles | Geometry | Maths | FuseSchool"
+  },
+  {
+    "id": "E0vPI3PPBBk",
+    "title": "Finding the Quadrant in Which an Angle Lies - Example 3"
+  },
+  {
+    "id": "FehnQ_2SgsM",
+    "title": "Shapes and angles"
+  },
+  {
+    "id": "Fjv_iP-wQqs",
+    "title": "❖ The Law of Cosines - SSS Example ❖"
+  },
+  {
+    "id": "GIMMX55C9iU",
+    "title": "Finding the Quadrant in Which an Angle Lies - Example 1"
+  },
+  {
+    "id": "It_bq5DzQ1Q",
+    "title": "The Law of Sines, Example 1"
+  },
+  {
+    "id": "L--6J9_LxT8",
+    "title": "Triangles | Geometry & Measures | Maths | FuseSchool"
+  },
+  {
+    "id": "LNCuXMNxQOM",
+    "title": "Law of Sines :  A Quick Example"
+  },
+  {
+    "id": "Ld7Vxb5XV6A",
+    "title": "Using algebra to find measures of angles formed from transversal | Geometry | Khan Academy"
+  },
+  {
+    "id": "M7NVKImDqGg",
+    "title": "Solving for an angle | Geometry | 4th grade | Khan Academy"
+  },
+  {
+    "id": "MZD-bO4ubsA",
+    "title": "Side Angle Side for Triangles, Finding Missing Sides/Angles, Example 1"
+  },
+  {
+    "id": "MmFjNPoYoDc",
+    "title": "Complementary and Supplementary Angles - Example 1"
+  },
+  {
+    "id": "OvjEmD3EU3E",
+    "title": "Law of Cosines, Example 4"
+  },
+  {
+    "id": "PlY3e_-9JUA",
+    "title": "Angle bisector theorem examples | Geometry | Khan Academy"
+  },
+  {
+    "id": "RO4FECW_1LI",
+    "title": "Solving a Triangle, SSA, Example 2"
+  },
+  {
+    "id": "RP9LlU0Jtdc",
+    "title": "Exterior Angles Of Polygons | Geometry & Measures | Maths | FuseSchool"
+  },
+  {
+    "id": "TJaHNxJk5-4",
+    "title": "Three equation application problem | Algebra II | Khan Academy"
+  },
+  {
+    "id": "TOobWKx1xe0",
+    "title": "Find measure of vertical angles | Geometry | 7th grade | Khan Academy"
+  },
+  {
+    "id": "VV3rSBae-KY",
+    "title": "Coterminal Angles - Example 2"
+  },
+  {
+    "id": "W9B3VYdC5T8",
+    "title": "Sum of the exterior angles of convex polygon | Geometry | Khan Academy"
+  },
+  {
+    "id": "WI_U1X-jPHg",
+    "title": "Angles In Parallel Lines | Geometry & Measures  | Maths | FuseSchool"
+  },
+  {
+    "id": "XDOH9Ul2OOM",
+    "title": "Find measure of complementary angles | Angles and intersecting lines | Geometry | Khan Academy"
+  },
+  {
+    "id": "YE8XHCcTuo0",
+    "title": "Interior Angles | Geometry & Measures | Maths | FuseSchool"
+  },
+  {
+    "id": "_jSgVrapzgk",
+    "title": "Law of Sines, Example 3"
+  },
+  {
+    "id": "aKoWJoO43y8",
+    "title": "SAT Math - Question 17, 2016 Edition and Beyond"
+  },
+  {
+    "id": "cQXSXkBMsXU",
+    "title": "The Law of Sines, Example 2"
+  },
+  {
+    "id": "cuXHYYVjyT0",
+    "title": "Supplementary Angles : Finding the Measure of Two Angles Algebraically"
+  },
+  {
+    "id": "dfd8IlsXZgk",
+    "title": "Finding the Quadrant in Which an Angle Lies - Example 2"
+  },
+  {
+    "id": "dz5YpNFuhRQ",
+    "title": "Coterminal Angles - Example 1"
+  },
+  {
+    "id": "fX1TVN9QB5U",
+    "title": "Review Problems for Calculus - Problems 66-69"
+  },
+  {
+    "id": "hhbfXGrz3jg",
+    "title": "Using Side Angle Side SAS to Find a Missing Angle"
+  },
+  {
+    "id": "hmj3_zbz2eg",
+    "title": "Triangle angle example 1 | Angles and intersecting lines | Geometry | Khan Academy"
+  },
+  {
+    "id": "iqeGTtyzQ1I",
+    "title": "Triangle angle example 3 | Angles and intersecting lines | Geometry | Khan Academy"
+  },
+  {
+    "id": "lQ5AuNVjxhI",
+    "title": "Types of Triangles in Euclidean Geometry"
+  },
+  {
+    "id": "lW6wy1Fr0sM",
+    "title": "SAT Math - Question 3, Section 2, 2016 Edition and Beyond"
+  },
+  {
+    "id": "qE3-4ZfMCZQ",
+    "title": "Law of Sines - Application/Word Problem, Ex 3"
+  },
+  {
+    "id": "qG3HnRccrQU",
+    "title": "Sum of interior angles of a polygon | Angles and intersecting lines | Geometry | Khan Academy"
+  },
+  {
+    "id": "qdYx4qk2UHU",
+    "title": "Acute Obtuse and Right Angles"
+  },
+  {
+    "id": "roPiQQXvY-4",
+    "title": "Complementary and Supplementary Angles - Example 2"
+  },
+  {
+    "id": "sZMezOCZr40",
+    "title": "Triangles: using angles to categorize | 4th grade | Khan Academy"
+  },
+  {
+    "id": "tS7cQX6C_zY",
+    "title": "Law of Cosines, Example 2"
+  },
+  {
+    "id": "wPFy-0qJBOY",
+    "title": "Solving a Triangle, SSA, Example 1"
+  },
+  {
+    "id": "xfgleE_YR7s",
+    "title": "Coterminal Angles - Example 3"
+  },
+  {
+    "id": "yL4_LLiX_XE",
+    "title": "Side Angle Side for Triangles, Finding Missing Sides/Angles, Example 2"
+  },
+  {
+    "id": "yXg5CYuCcU4",
+    "title": "2003 AIME II problem 5 minor correction | Math for fun and glory | Khan Academy"
+  },
+  {
+    "id": "z8BoVhTkaBw",
+    "title": "Finding Missing Angles"
+  },
+  {
+    "id": "zNtbi4OJs9I",
+    "title": "Find measure of supplementary angles | Angles and intersecting lines | Geometry | Khan Academy"
+  },
+  {
+    "id": "zrqzG6xKa1A",
+    "title": "Angles (part 2) | Angles and intersecting lines | Geometry | Khan Academy"
+  }
+]

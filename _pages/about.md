@@ -26,6 +26,7 @@ My research interest includes MLLM, Video LLM and Video Agent. <a href="https://
 
 
 # 🔥 News
+- *2026.12*: &nbsp; Explore [EVA]({{ '/eva/' | relative_url }}), an educational video agent that turns video collections into illustrated learning reports.
 - *2026.12*: &nbsp; The [ResiSight]({{ '/resisight/' | relative_url }}) project page is live with interactive demos on visual token compression.
 - *2026.11*: &nbsp;🎉🎉 New paper [ManimCode](https://liang-zhengyang.github.io/manimcode/): a single 4B model that writes, reviews, and revises educational animations, trained on 24,034 render-verified revision trajectories.
 - *2025.12*: &nbsp;🎉🎉 We have launched the first open-web video search benchmark: [Video-Browsecomp](https://liang-zhengyang.github.io/video-browsecomp/).
@@ -48,6 +49,17 @@ My research interest includes MLLM, Video LLM and Video Agent. <a href="https://
   <span id="publication-count" role="status" aria-live="polite" aria-atomic="true"></span>
 </div>
 <div id="scholar-publications" class="publication-scroll" tabindex="0" role="region" aria-label="Publications, scroll to browse"></div>
+<div class='paper-box' data-scholar-year='2026'><div class='paper-box-image'><div class="paper-image-container"><div class="badge">Project</div><img src="{{ '/eva/cases/angles/frames/7pqZj-83BuI_at_175.4.jpg' | relative_url }}" alt="Video frame showing a worked geometry example from an EVA report" width="200" height="150" loading="lazy"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Connecting the Dots: Turning Video Collections into Illustrated Learning Reports]({{ '/eva/' | relative_url }})
+
+<strong>Zhengyang Liang</strong>, Ming Li, Kun Zhu, Lizi Liao
+
+[**Paper**]({{ '/eva/assets/connecting-the-dots.pdf' | relative_url }})|[**HomePage**]({{ '/eva/' | relative_url }}) <strong><span class='show_paper_citations' data-title='Connecting the Dots: Turning Video Collections into Illustrated Learning Reports'></span></strong>
+</div>
+</div>
+
 <div class='paper-box' data-scholar-year='2026'><div class='paper-box-image'><div class="paper-image-container"><div class="badge">Project</div><img src="{{ '/resisight/assets/teaser.webp' | relative_url }}" alt="ResiSight compares four ways to supervise a model using retained visual tokens" width="200" height="150" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">
 
