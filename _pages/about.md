@@ -27,7 +27,7 @@ My research interest includes MLLM, Video LLM and Video Agent. <a href="https://
 
 # 🔥 News
 - *2026.12*: &nbsp; Explore [EVA]({{ '/eva/' | relative_url }}), an educational video agent that turns video collections into illustrated learning reports.
-- *2026.12*: &nbsp; The [ResiSight]({{ '/resisight/' | relative_url }}) project page is live with interactive demos on visual token compression.
+- *2026.12*: &nbsp; The [ResiSight paper](https://arxiv.org/abs/2612.16368) is on arXiv. Try the interactive demos on the [project page]({{ '/resisight/' | relative_url }}).
 - *2026.11*: &nbsp;🎉🎉 New paper [ManimCode](https://liang-zhengyang.github.io/manimcode/): a single 4B model that writes, reviews, and revises educational animations, trained on 24,034 render-verified revision trajectories.
 - *2025.12*: &nbsp;🎉🎉 We have launched the first open-web video search benchmark: [Video-Browsecomp](https://liang-zhengyang.github.io/video-browsecomp/).
 - *2025.11*: &nbsp;🎉🎉 We released UniVA, an open-source universal video agent. Try it on [UniVA](https://univa.online).
@@ -60,7 +60,7 @@ My research interest includes MLLM, Video LLM and Video Agent. <a href="https://
 </div>
 </div>
 
-<div class='paper-box' data-scholar-year='2026'><div class='paper-box-image'><div class="paper-image-container"><div class="badge">Project</div><img src="{{ '/resisight/assets/teaser.webp' | relative_url }}" alt="ResiSight compares four ways to supervise a model using retained visual tokens" width="200" height="150" loading="lazy"></div></div>
+<div class='paper-box' data-scholar-year='2026'><div class='paper-box-image'><div class="paper-image-container"><div class="badge">arXiv</div><img src="{{ '/resisight/assets/teaser.webp' | relative_url }}" alt="ResiSight compares four ways to supervise a model using retained visual tokens" width="200" height="150" loading="lazy"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation]({{ '/resisight/' | relative_url }})
@@ -68,7 +68,7 @@ My research interest includes MLLM, Video LLM and Video Agent. <a href="https://
 Jiatong Si<sup>*</sup>, <strong>Zhengyang Liang<sup>*</sup></strong>, Zhihan Zhang, Lizi Liao<br>
 <small>* Equal contribution</small>
 
-[**HomePage**]({{ '/resisight/' | relative_url }}) <strong><span class='show_paper_citations' data-title='ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation'></span></strong>
+[**Paper**](https://arxiv.org/pdf/2612.16368)|[**arXiv**](https://arxiv.org/abs/2612.16368)|[**HomePage**]({{ '/resisight/' | relative_url }})|[**BibTeX**]({{ '/resisight/' | relative_url }}#citation) <strong><span class='show_paper_citations' data-title='ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation'></span></strong>
 </div>
 </div>
 

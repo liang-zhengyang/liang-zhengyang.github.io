@@ -393,7 +393,13 @@ h1 span{animation:wide 1.3s cubic-bezier(.2,.8,.2,1)}
 <p class="say">A frozen compressor keeps only a few visual tokens. ResiSight teaches the decoder to answer from what it can still see.</p>
 <p class="hint">Move over the photo to bring its tokens back.</p>
 <p class="where">Singapore Management University</p>
-<div class="acts"><span class="btn off">Paper <em>coming soon</em></span><span class="btn off">Code <em>coming soon</em></span><a class="btn go" href="#cbcg">Try the demos</a><a class="btn" href="#citation">BibTeX</a></div>
+<div class="acts">
+  <a class="btn" href="https://arxiv.org/pdf/2612.16368">Paper</a>
+  <a class="btn" href="https://arxiv.org/abs/2612.16368">arXiv</a>
+  <span class="btn off">Code <em>coming soon</em></span>
+  <a class="btn go" href="#cbcg">Try the demos</a>
+  <a class="btn" href="#citation">BibTeX</a>
+</div>
 </div>
 <div class="stage" id="stage"><img id="street" src="assets/gqa_street.jpg" width="448" height="640" alt="A man sits on a fire hydrant beside a child, in front of a shop with a teal awning. There is no bag in the image. The 64 retained visual tokens float in place and the 216 pruned ones drift away."><canvas id="field" aria-hidden="true"></canvas><span class="flag" id="flag">claimed bag</span>
 <div class="switch" role="group" aria-label="What to show"><button type="button" id="see-kept" aria-pressed="true">What the decoder sees</button><button type="button" id="see-full" aria-pressed="false">Full image</button></div></div>
@@ -517,12 +523,16 @@ h1 span{animation:wide 1.3s cubic-bezier(.2,.8,.2,1)}
 <div><div class="scroll"><table><thead><tr><th rowspan="2">Benchmark</th><th class="grp" colspan="2">Qwen3.5-4B</th><th class="grp" colspan="2">LLaVA-OneVision-1.5-4B</th></tr><tr><th>Frozen</th><th>ResiSight</th><th>Frozen</th><th>ResiSight</th></tr></thead><tbody><tr><th>M3CoT</th><td>33.22</td><td><b>43.87</b><small>+10.66</small></td><td>26.96</td><td><b>41.50</b><small>+14.54</small></td></tr><tr><th>VQAv2-Lite</th><td>41.40</td><td><b>48.20</b><small>+6.80</small></td><td>47.20</td><td><b>48.40</b><small>+1.20</small></td></tr><tr><th>MME</th><td>956.9</td><td><b>1348.3</b><small>+391.5</small></td><td>1229.2</td><td><b>1332.2</b><small>+103.1</small></td></tr><tr><th>GQA</th><td>36.44</td><td><b>40.51</b><small>+4.06</small></td><td>39.50</td><td><b>41.49</b><small>+2.00</small></td></tr></tbody></table></div><p class="note">VisPruner-based selection at requested 1% retention. Metrics as in the results above. Small numbers: gain over the frozen model.</p></div>
 </div></section>
 
-<section class="band dis" id="resources"><div class="in"><h2>Resources</h2><div class="res"><div><h3>Paper</h3><p>Method, experiments and the supplementary material.</p><span class="soon">Coming soon</span></div><div><h3>Code</h3><p>M3CoT preparation, the feature cache with the training-free compressor, and ResiSight training for the multi-budget and 1% configurations.</p><span class="soon">Coming soon</span></div><div><h3>Training data</h3><p>3,538 M3CoT examples train every Qwen3.5-9B adapter. The dataset is released by its authors.</p><a href="https://aclanthology.org/2024.acl-long.446/">M3CoT paper</a></div></div></div></section>
+<section class="band dis" id="resources"><div class="in"><h2>Resources</h2><div class="res"><div><h3>Paper</h3><p>Method, experiments and the supplementary material.</p><a href="https://arxiv.org/pdf/2612.16368">arXiv PDF</a></div><div><h3>Code</h3><p>M3CoT preparation, the feature cache with the training-free compressor, and ResiSight training for the multi-budget and 1% configurations.</p><span class="soon">Coming soon</span></div><div><h3>Training data</h3><p>3,538 M3CoT examples train every Qwen3.5-9B adapter. The dataset is released by its authors.</p><a href="https://aclanthology.org/2024.acl-long.446/">M3CoT paper</a></div></div></div></section>
 
-<section class="band night dis last" id="citation"><div class="in"><h2>Citation</h2><div class="bib"><pre id="bib">@misc{resisight2026,
-  title  = {ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation},
-  author = {Si, Jiatong and Liang, Zhengyang and Zhang, Zhihan and Liao, Lizi},
-  year   = {2026}
+<section class="band night dis last" id="citation"><div class="in"><h2>Citation</h2><div class="bib"><pre id="bib">@misc{si2026resisightadaptingdecodersvisual,
+      title={ResiSight: Adapting Decoders to Visual Token Compression via On-Policy Self-Distillation},
+      author={Jiatong Si and Zhengyang Liang and Zhihan Zhang and Lizi Liao},
+      year={2026},
+      eprint={2612.16368},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.16368},
 }</pre><button type="button" id="copy">Copy</button></div></div></section>
 
 <footer class="night"><div class="in"><span>ResiSight, Singapore Management University</span><span>Photos: GQA and M3CoT datasets</span></div></footer>
