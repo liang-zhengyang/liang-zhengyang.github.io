@@ -233,4 +233,15 @@ Meiyu Liang, Junping Du<sup>✉</sup>, **Zhengyang Liang**, Yongwang Xing, Wei H
       loading="lazy"
     >
   </a>
+  <div id="visitor-map" hidden
+       data-geometry="{{ '/assets/visitor-map.json' | relative_url }}"
+       data-stats="https://raw.githubusercontent.com/{{ site.repository }}/visitor-stats/countries.json">
+    <svg viewBox="0 0 960 440" role="img" aria-label="Homepage visits by country or region over the last 30 days">
+      <g class="countries"></g>
+      <g class="markers"></g>
+    </svg>
+    <div class="visitor-counts"></div>
+    <a href="https://librecounter.org/liang-zhengyang.github.io/show" rel="noopener noreferrer">Visits by country · Last 30 days</a>
+  </div>
 </div>
+<script defer src="{{ '/assets/js/visitor-map.js' | relative_url }}"></script>

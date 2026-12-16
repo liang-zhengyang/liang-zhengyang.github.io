@@ -1,0 +1,62 @@
+name: Refresh visitor map
+
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/visitor-map.yml"]
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */4 * * *"
+
+permissions:
+  contents: write
+
+concurrency: visitor-map
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      # LibreCounter doesn't allow cross-origin reads. Publish only the country totals.
+      - uses: actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd # v8
+        with:
+          script: |
+            const response = await fetch("https://librecounter.org/liang-zhengyang.github.io/siteStats?days=30", {
+              signal: AbortSignal.timeout(30000)
+            });
+            if (!response.ok) throw new Error("LibreCounter HTTP " + response.status);
+            const { total, byCountry } = await response.json();
+            if (!Number.isSafeInteger(total) || total < 0 || (total && !byCountry)) {
+              throw new Error("Missing LibreCounter totals");
+            }
+            const countries = Object.entries(byCountry || {})
+              .filter(([code, n]) => /^[A-Z]{2}$/.test(code) && Number.isSafeInteger(n) && n > 0)
+              .sort(([a], [b]) => a.localeCompare(b));
+            const content = JSON.stringify(Object.fromEntries(countries)) + "\n";
+
+            // Keep generated data separate from the site and skip unchanged snapshots.
+            const branch = "visitor-stats";
+            const repo = context.repo;
+            const git = github.rest.git;
+            let previous;
+            try {
+              previous = (await github.rest.repos.getBranch({ ...repo, branch })).data.commit;
+            } catch (error) {
+              if (error.status !== 404) throw error;
+            }
+            const base = previous?.commit.tree.sha;
+            const { data: tree } = await git.createTree({
+              ...repo, base_tree: base,
+              tree: [{ path: "countries.json", mode: "100644", type: "blob", content }]
+            });
+            if (tree.sha === base) return;
+            const { data: commit } = await git.createCommit({
+              ...repo, message: "Refresh 30-day visit counts", tree: tree.sha,
+              parents: previous ? [previous.sha] : []
+            });
+            if (previous) {
+              await git.updateRef({ ...repo, ref: "heads/" + branch, sha: commit.sha });
+            } else {
+              await git.createRef({ ...repo, ref: "refs/heads/" + branch, sha: commit.sha });
+            }
